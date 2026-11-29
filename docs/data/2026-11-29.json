@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:06:05+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+2.69%",
+    "GOOGL": "+0.68%",
+    "AAPL": "+0.83%",
+    "MSFT": "+0.60%",
+    "NVDA": "+0.80%",
+    "META": "+3.13%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "Audible取消有聲書下載權限，引發用戶權益爭議",
+          "core_summary": "Audible無預警移除用戶下載已購買有聲書的功能，引發廣泛消費者不滿與數位內容所有權的爭議，影響用戶對平台服務的信任。",
+          "expert_insight": "金融市場：此舉可能導致部分用戶轉向其他平台或影響訂閱續訂率，值得關注其對數位內容商業模式及消費者權益保障的長遠影響。媒體設計：從用戶體驗角度看，移除核心功能將嚴重損害用戶對內容所有權的認知，影響平台信譽與使用者黏著度。",
+          "source_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "tags": [
+            "數位內容",
+            "消費者權益",
+            "訂閱經濟"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源CRM「Twenty」瞄準Salesforce市場，原生整合AI功能",
+          "core_summary": "Twenty推出作為Salesforce的開源替代方案，專為AI時代設計，強調其原生整合AI功能，旨在提供企業更靈活、高效的客戶關係管理解決方案。",
+          "expert_insight": "金融市場：AI原生CRM的興起，預示企業軟體市場的重新洗牌，傳統巨頭需加速AI轉型以應對開源方案帶來的競爭壓力。教育科技：這也反映了企業培訓與人才發展對AI工具技能的需求日益增長，未來CRM操作可能更依賴AI協作能力。",
+          "source_url": "https://github.com/twentyhq/twenty",
+          "tags": [
+            "CRM",
+            "開源軟體",
+            "AI應用"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "OpenCode：開源AI程式碼代理，實現自動化開發新里程",
+          "core_summary": "OpenCode作為一個開源的AI程式碼代理，旨在協助開發者自動化程式碼生成、除錯與優化等任務，提高開發效率。",
+          "expert_insight": "教育科技：這類工具將改變程式設計學習方式，學生可透過AI輔助理解複雜概念，但同時也需培養批判性思維與驗證AI輸出的能力。媒體設計：程式碼代理能加速互動式媒體與應用開發，讓設計師更快將創意原型轉化為實際產品。",
+          "source_url": "https://github.com/anomalyco/opencode",
+          "tags": [
+            "AI程式碼",
+            "開發者工具",
+            "自動化"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "極簡百行程式碼AI代理，高效解決GitHub問題與命令列任務",
+          "core_summary": "mini-swe-agent是一個僅用百行程式碼寫成的AI代理，能有效解決GitHub上的程式碼問題，並在命令列環境中提供幫助，展現AI代理在軟體工程任務上的高效潛力。",
+          "expert_insight": "教育科技：這類輕量級AI工具對於程式設計初學者而言是極佳的輔助，可學習其設計思路，並理解AI如何處理實際開發問題。金融市場：企業導入此類Agent可大幅提升軟體開發與維運效率，降低人力成本，提升技術部門的投資報酬率。",
+          "source_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "tags": [
+            "AI代理",
+            "軟體開發",
+            "自動化工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google研究推出多代理AI框架，自動化生成學術論文草稿",
+          "core_summary": "Google Research的PaperOrchestra是一個多代理AI框架，旨在實現AI研究論文的自動化寫作，從概念到初稿，協助研究者提升寫作效率。",
+          "expert_insight": "教育科技：這項工具將對學術寫作與研究方法產生深遠影響，大學和研究機構需重新審視學術誠信規範與AI輔助寫作的界線。媒體設計：利用AI生成文字的工具普及，媒體內容創作流程也將加速，但如何確保內容原創性與深度仍是重要挑戰。",
+          "source_url": "https://github.com/google-research/paper-orchestra",
+          "tags": [
+            "AI寫作",
+            "學術研究",
+            "多代理系統"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "AutoClip開源AI影片剪輯工具，打造在地化短影音生成方案",
+          "core_summary": "AutoClip是一個開源的AI影片剪輯桌面工具，作為OpusClip的替代方案，能將長影片自動剪輯成短片、生成字幕、封面及文案，並支援多種社群平台。",
+          "expert_insight": "媒體設計：這項工具大幅降低短影音製作門檻，創作者能專注內容發想，提升效率；同時，開源性質也鼓勵社群協作，推動AI影片編輯技術的普及。教育科技：對於教師和學生製作教學短片、課程精華，或傳播知識內容，AutoClip提供了一個免費且高效的解決方案，有助於豐富多媒體教學資源。",
+          "source_url": "https://github.com/zhouxiaoka/autoclip",
+          "tags": [
+            "AI影片剪輯",
+            "短影音",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Luciole Mono字體：為提升終端機閱讀體驗而生",
+          "core_summary": "Luciole Mono是一款專為終端機設計的等寬字體，強調提升程式碼與文本的可讀性與視覺舒適度，致力於優化開發者的長期閱讀體驗。",
+          "expert_insight": "媒體設計：字體設計對使用者體驗影響深遠，一款優秀的開發者字體能有效降低視覺疲勞，提升工作效率，是UI/UX設計中不可或缺的細節。教育科技：對於程式設計學習者而言，清晰易讀的程式碼顯示能幫助他們更好地理解語法結構，減少因視覺混淆造成的錯誤，提高學習效率。",
+          "source_url": "https://scriptor-pro.github.io/luciole-mono/",
+          "tags": [
+            "字體設計",
+            "使用者體驗",
+            "開發者工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "互動式舊金山機場微縮實時地圖，呈現飛航動態",
+          "core_summary": "一位開發者展示了一個微型化的舊金山國際機場實時地圖，能夠即時顯示航班動態，提供使用者沉浸式的互動體驗。",
+          "expert_insight": "媒體設計：這類數據視覺化專案結合了實時數據與互動設計，是資訊呈現的創新方式，能有效提升用戶對複雜資訊的理解與參與度。教育科技：此類模擬與視覺化工具可應用於地理、交通管理或資料科學教學，讓學生透過實例了解複雜系統的運作，提升學習興趣。",
+          "source_url": "https://tinysfo.com/",
+          "tags": [
+            "數據視覺化",
+            "互動體驗",
+            "即時動態"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "AI原生筆記應用EdgeEver：Evernote與Obsidian的強大替代者",
+          "core_summary": "EdgeEver是一款AI原生的筆記應用，提供跨平台同步、豐富的筆記形式（如心智圖、圖表）與網頁擷取功能，旨在成為Evernote和Obsidian的免費開源替代方案。",
+          "expert_insight": "教育科技：整合AI的筆記工具將徹底改變學習與知識管理方式，學生能更高效地整理、分析資訊，促進深度學習與創造性思維。媒體設計：這類工具的興起，提示設計師需思考如何讓AI輔助下的資訊呈現更具視覺化與互動性，提升用戶的知識獲取效率。",
+          "source_url": "https://github.com/tianma-if/edgeever",
+          "tags": [
+            "AI筆記",
+            "知識管理",
+            "開源軟體"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "AI物理學突破模擬器：探索科學發現的AI潛力",
+          "core_summary": "此模擬器旨在展示AI如何協助進行物理學研究，探索新理論與突破的潛力，為科學發現提供新的視角與工具。",
+          "expert_insight": "教育科技：這類模擬工具為科學教育帶來革命，學生能透過互動體驗理解複雜的物理概念與研究過程，激發對科學探索的興趣。媒體設計：將抽象的科學理論以可視化、互動式模擬呈現，能有效傳達知識，提升大眾科學素養，是教育內容設計的重要趨勢。",
+          "source_url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "tags": [
+            "AI科學",
+            "物理教育",
+            "科學模擬"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Claude Code學術研究技能包，AI助攻學術寫作全流程",
+          "core_summary": "這是一個專為Claude Code設計的學術研究技能包，涵蓋從研究、寫作、審閱到最終定稿的學術流程，旨在提升研究人員的效率。",
+          "expert_insight": "教育科技：AI輔助學術研究工具的發展，將重塑大學生的論文寫作與研究方法，教師需引導學生學會如何有效利用AI，同時確保學術原創性和倫理規範。媒體設計：學術資訊的產出與傳播將因AI工具加速，未來如何設計更有效的學術內容呈現與評估機制將是重要課題。",
+          "source_url": "https://github.com/Imbad0202/academic-research-skills",
+          "tags": [
+            "AI學術",
+            "研究寫作",
+            "教育應用"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Hugging Face平台出現帶惡意軟體GGUF模型，逾2400用戶受害",
+          "core_summary": "在Hugging Face平台上發現帶有惡意軟體的GGUF格式大型語言模型，已導致超過2400名用戶受到影響，凸顯開源AI模型安全性的嚴重隱憂。",
+          "expert_insight": "金融市場：企業採用開源AI模型需謹慎評估其安全性與供應鏈風險，這將影響企業在AI投資上的決策與風險控管策略。教育科技：在推廣AI教育時，必須強調開源模型的使用安全與風險意識，培養學生具備辨識潛在威脅的能力。",
+          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "tags": [
+            "AI安全",
+            "開源模型",
+            "惡意軟體"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "PyTorch推出Torchtitan平台，簡化生成式AI模型訓練流程",
+          "core_summary": "PyTorch發布Torchtitan，一個原生的生成式AI模型訓練平台，旨在提供開發者更高效、便捷的工具來構建和訓練複雜的生成式AI模型。",
+          "expert_insight": "開發者工具：此平台簡化了生成式AI模型的開發和訓練過程，降低技術門檻，加速AI應用的創新與普及。教育科技：大學和研究機構可利用Torchtitan作為教學和實驗平台，讓學生更容易接觸和實踐最前沿的生成式AI技術。",
+          "source_url": "https://github.com/pytorch/torchtitan",
+          "tags": [
+            "PyTorch",
+            "生成式AI",
+            "模型訓練"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "vLLM支援華為昇騰硬體：AI模型推論效率再提升",
+          "core_summary": "vLLM專案推出社群維護的華為昇騰(Ascend)硬體插件，旨在優化大型語言模型在特定硬體上的推論性能，提高運算效率。",
+          "expert_insight": "金融市場：硬體兼容性是AI基礎設施投資的重要考量，支援更多元硬體有助於降低成本、提升效率，影響企業在AI部署的策略。教育科技：這也意味著學術研究在不同硬體環境下進行AI模型訓練與推論的可能性增加，有利於推動AI技術的普及與多元發展。",
+          "source_url": "https://github.com/vllm-project/vllm-ascend",
+          "tags": [
+            "LLM推論",
+            "硬體優化",
+            "開源協作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "台灣萬家福網購系統遭駭，部分會員及訂單資料恐外洩",
+          "core_summary": "台灣連鎖量販超市萬家福的網購系統近日遭攻擊，初步調查顯示部分會員及訂單資料可能外洩，但公司聲明未發現信用卡號等金融資料外洩。",
+          "expert_insight": "金融市場：雖然未直接涉及金融資料，但客戶個資外洩事件將嚴重損害企業商譽與消費者信任，可能引發潛在的法律訴訟與合規成本。教育科技：此事件再次提醒大眾和企業加強網路安全意識與個人資料保護教育的重要性，學習如何防範釣魚詐騙等次生風險。",
+          "source_url": "https://www.ithome.com.tw/news/180866",
+          "tags": [
+            "資料外洩",
+            "網路安全",
+            "消費者隱私"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "AI助理誤導租客延遲繳租，導致房客遭驅逐引發法律爭議",
+          "core_summary": "一位房客因聽信房東AI助理的訊息，誤以為可以延遲繳納租金，結果遭驅逐。此事件凸顯AI在關鍵決策應用上的倫理與法律責任問題。",
+          "expert_insight": "金融市場：企業在導入AI自動化客服或決策系統時，必須嚴格評估其法律責任與風險，這將影響保險業對AI相關風險的定價，以及企業對AI技術投資的審慎程度。教育科技：這案例是極佳的AI倫理教育素材，強調人類需對AI的輸出保持批判性思維，並理解AI決策的潛在局限性與後果。",
+          "source_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "tags": [
+            "AI倫理",
+            "法律責任",
+            "自動化決策"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
