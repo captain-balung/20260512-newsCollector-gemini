@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:06:29+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+2.69%",
+    "GOOGL": "+0.68%",
+    "AAPL": "+0.83%",
+    "MSFT": "+0.60%",
+    "NVDA": "+0.80%",
+    "META": "+3.13%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "Fortinet在台啟用資料中心，助攻敏感產業雲端轉型",
+          "core_summary": "國際資安大廠Fortinet在臺灣啟用全新的資料中心，旨在協助政府與金融等受法規限制的敏感產業，能更順暢地採用雲端服務架構的先進解決方案，確保數位主權與合規性。",
+          "expert_insight": "金融市場視角：此舉顯示國際資安業者對臺灣市場的高度重視，特別是針對金融機構的法規遵循需求，將有助於臺灣金融業在擁抱雲端技術的同時，強化資料安全與主權保障。",
+          "source_url": "https://www.ithome.com.tw/news/180868",
+          "tags": [
+            "SASE",
+            "資料中心",
+            "金融資安"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Nvidia晶片走私中國案頻傳，美聯邦追蹤近10億美元貨物",
+          "core_summary": "美國聯邦政府近期揭露四起案件，涉及價值高達9.74億美元的Nvidia晶片和伺服器走私至中國，凸顯出美國對高階AI晶片出口管制的挑戰與漏洞，以及國際科技供應鏈的複雜性。",
+          "expert_insight": "金融市場視角：此類大規模晶片走私案不僅影響Nvidia的合規性與市場聲譽，更暗示地緣政治緊張下，科技貿易摩擦可能帶來的供應鏈風險與市場不確定性，值得投資人密切關注。",
+          "source_url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "tags": [
+            "Nvidia",
+            "晶片走私",
+            "地緣政治"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Twenty開源CRM挑戰Salesforce，主打AI原生設計",
+          "core_summary": "Twenty推出開源的客戶關係管理（CRM）軟體，旨在成為Salesforce的AI原生替代品，強調提供更彈性、客製化且專為AI時代設計的解決方案，以滿足現代企業需求。",
+          "expert_insight": "金融市場視角：開源AI原生CRM的興起，將加速金融機構在客戶管理與行銷自動化方面的數位轉型，降低對傳統巨頭軟體的依賴，同時提升資料整合與AI應用潛力，改變市場競爭格局。",
+          "source_url": "https://github.com/twentyhq/twenty",
+          "tags": [
+            "CRM",
+            "開源軟體",
+            "AI應用",
+            "企業軟體"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "PyPI強化供應鏈安全，新增套件來源異常警告",
+          "core_summary": "Python套件索引服務PyPI推出新版介面，新增安全性分頁及四種套件來源異常警告，旨在協助開發者辨識潛在的供應鏈攻擊跡象，如帳號遭接管或發布流程被入侵。",
+          "expert_insight": "媒體設計視角：軟體供應鏈的安全性對數位產品開發至關重要，尤其是AI應用往往依賴大量第三方套件。PyPI的強化有助於保障開發者使用的素材來源純淨，減少惡意程式碼植入的風險，確保AI模型與應用的可靠性。",
+          "source_url": "https://www.ithome.com.tw/news/180824",
+          "tags": [
+            "Python",
+            "供應鏈安全",
+            "開發者工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "earendil-works/pi：統一AI代理開發工具包，簡化LLM應用",
+          "core_summary": "earendil-works/pi是一個開源的AI代理開發工具包，提供統一的LLM API介面、代理循環機制、TUI（文字使用者介面）以及CLI程式碼代理功能，旨在簡化AI應用的開發流程。",
+          "expert_insight": "教育科技視角：此類工具包能大幅降低AI代理開發的技術門檻，讓更多教育者、研究者和學生能快速實驗和建構基於LLM的應用，促進AI技術在教育領域的創新與普及。",
+          "source_url": "https://github.com/earendil-works/pi",
+          "tags": [
+            "AI代理",
+            "LLM",
+            "開發工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "mini-swe-agent：百行程式碼打造高效AI程式碼代理",
+          "core_summary": "SWE-agent/mini-swe-agent是一個僅百行程式碼的輕量級AI代理，專為解決GitHub Issue或協助指令行任務設計，並在SWE-bench上取得了超過74%的驗證分數，展現極高的效率與實用性。",
+          "expert_insight": "媒體設計視角：這類高效精簡的AI程式碼代理，能顯著提升開發團隊的工作效率，自動化常見的程式碼修復與開發任務。對於媒體內容管理系統或互動式應用開發而言，可加速迭代週期並減少人為錯誤。",
+          "source_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "tags": [
+            "AI程式碼代理",
+            "開發效率",
+            "GitHub"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "AutoClip開源AI影片剪輯工具，打造短影音快速生產力",
+          "core_summary": "AutoClip是一個開源的AI影片剪輯桌面工具，作為OpusClip的替代方案，能將長影片自動剪輯成適合抖音、小紅書、TikTok等平台的短影片，並自動生成字幕、封面及文案，實現一鍵出片。",
+          "expert_insight": "媒體設計視角：這款工具極大地降低了短影音內容創作的門檻與成本，對於內容創作者和媒體公司而言，意味著可以更快速、大規模地生產多平台內容，搶佔用戶注意力，徹底改變短影音的生產流程。",
+          "source_url": "https://github.com/zhouxiaoka/autoclip",
+          "tags": [
+            "AI剪輯",
+            "短影片",
+            "內容創作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Edgeever：AI原生筆記應用，打造Evernote與Obsidian替代品",
+          "core_summary": "Edgeever是一款AI原生的筆記應用程式，旨在提供Evernote和Obsidian的替代方案。它支援多平台即時同步、豐富的筆記形式（如表格、心智圖、圖表），並具備網頁剪輯器與MCP功能，承諾100%免費使用。",
+          "expert_insight": "教育科技視角：這款結合AI的筆記工具，將能革新學生的學習方式與知識管理效率，透過AI輔助整理、連結與產出內容，提升學術表現與創造力，是數位學習環境中極具潛力的新工具。",
+          "source_url": "https://github.com/tianma-if/edgeever",
+          "tags": [
+            "AI筆記",
+            "知識管理",
+            "教育應用"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google PaperOrchestra：多代理框架自動化AI學術寫作",
+          "core_summary": "Google Research發布PaperOrchestra，一個多代理框架，專為自動化AI研究論文寫作而設計。它整合多個AI代理，協同完成從研究到撰寫的複雜學術工作流程。",
+          "expert_insight": "教育科技視角：此框架的出現，將對學術研究與教育產生深遠影響。它能輔助研究人員處理耗時的文獻梳理與論文草稿撰寫，加速知識產出，同時也對學術誠信與AI輔助寫作的倫理規範提出新的挑戰。",
+          "source_url": "https://github.com/google-research/paper-orchestra",
+          "tags": [
+            "AI寫作",
+            "學術研究",
+            "教育創新"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Academic Research Skills：Claude Code專屬學術研究技能包",
+          "core_summary": "專為Claude Code設計的「學術研究技能包」，涵蓋了從研究、寫作、審閱、修改到最終定稿的完整學術流程，旨在為研究人員提供強大的AI輔助，優化論文產出效率與品質。",
+          "expert_insight": "教育科技視角：此技能包將成為研究人員的強大助手，透過AI自動化部分研究流程，學生和學者能更專注於高層次思考和創新。然而，也需正視其對學術獨立思考能力與潛在偏見的影響。",
+          "source_url": "https://github.com/Imbad0202/academic-research-skills",
+          "tags": [
+            "AI研究助手",
+            "學術寫作",
+            "教育工具"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "MITRE評估PQC成熟度，抗量子密碼學整合仍待加速",
+          "core_summary": "美國MITRE機構報告指出，在八類企業關鍵IT技術中，僅有兩類已正式整合後量子密碼學（PQC）數位簽章。這凸顯了企業IT在迎接量子時代挑戰方面，PQC技術成熟度仍有大幅提升空間。",
+          "expert_insight": "金融市場視角：量子計算對現有加密技術構成潛在威脅，金融機構的資料安全性面臨挑戰。PQC整合進度緩慢意味著未來金融資料可能存在風險，加速PQC部署將是保障長期資安的關鍵投資。",
+          "source_url": "https://www.ithome.com.tw/news/180844",
+          "tags": [
+            "後量子密碼學",
+            "PQC",
+            "資訊安全"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Bend 2：新型程式語言以證明機制防範AI錯誤",
+          "core_summary": "Bend 2是一種新型快速程式語言，其獨特之處在於透過證明機制來主動防範AI可能導致的錯誤，旨在提升AI應用開發的可靠性與安全性，為AI程式碼品質提供更堅實的保障。",
+          "expert_insight": "教育科技視角：這款語言的創新機制對培養下一代AI開發者至關重要。它將引導學生從源頭思考AI的錯誤防範，將「可靠性」內建於設計中，而非事後修補，有助於建構更安全、可信賴的AI系統。",
+          "source_url": "https://github.com/bendlang/bend",
+          "tags": [
+            "程式語言",
+            "AI安全",
+            "開發框架"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "PyTorch Titan：專為生成式AI模型打造的原生訓練平台",
+          "core_summary": "PyTorch團隊推出PyTorch Titan，一個原生的平台，專為大規模訓練生成式AI模型而設計。它提供一套優化的工具和架構，旨在簡化複雜的生成式AI模型開發與部署過程。",
+          "expert_insight": "媒體設計視角：生成式AI是媒體內容創作的未來。PyTorch Titan將大幅加速媒體從業人員和開發者構建自定義生成模型的能力，從文字、圖像到影音，為數位內容生產帶來革命性的效率提升與創新潛力。",
+          "source_url": "https://github.com/pytorch/torchtitan",
+          "tags": [
+            "PyTorch",
+            "生成式AI",
+            "模型訓練"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "逾2,300個日誌收集器缺乏身分驗證，恐誤導AI資安調查",
+          "core_summary": "資安新創Brava Security揭露，全球超過2,300個日誌收集器允許未經身分驗證的資料寫入，可能導致攻擊者偽造日誌，嚴重干擾資安事件調查，甚至誤導AI資安營運工具的判斷。",
+          "expert_insight": "金融市場視角：金融業對資安事件的反應速度與準確性至關重要。這項漏洞可能讓AI資安系統失效，增加潛在的詐欺與網路攻擊風險，對金融機構的數據完整性與客戶信任造成嚴重衝擊。",
+          "source_url": "https://www.ithome.com.tw/news/180849",
+          "tags": [
+            "資安漏洞",
+            "AI資安",
+            "網路攻擊"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "TrojanMaxxing：一鍵植入VLM後門，AI模型安全亮紅燈",
+          "core_summary": "研究發現透過「權重空間編程」（weight-space programming）可「一鍵式」地在視覺語言模型（VLM）中植入後門，該技術被命名為「TrojanMaxxing」，揭示了AI模型潛在的嚴重安全威脅。",
+          "expert_insight": "教育科技視角：隨著VLM在教育應用中越來越普及（如智能輔導、內容生成），此後門技術引發嚴峻的倫理與安全擔憂。一旦惡意內容或偏見被植入教學模型，可能對學習者造成誤導，影響教育公平性與知識的可靠性。",
+          "source_url": "https://arxiv.org/abs/2611.27425",
+          "tags": [
+            "AI安全",
+            "VLM",
+            "模型後門"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google帳號疑因Gemini使用遭停權，AI服務規範引爭議",
+          "core_summary": "有用戶反應其Google帳號因使用Gemini服務而被意外停權，引發社群對AI服務使用規範、帳號管理政策以及用戶權益的廣泛討論，凸顯AI倫理與平台責任的複雜性。",
+          "expert_insight": "媒體設計視角：AI服務平台的帳號停權爭議，將迫使媒體內容創作者和設計師更加審慎地評估AI工具的使用風險，並可能促使平台方制定更清晰、透明的使用規範，以平衡內容審查與用戶自由，避免類似事件再次發生。",
+          "source_url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "tags": [
+            "Google Gemini",
+            "帳號停權",
+            "AI倫理",
+            "用戶權益"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
