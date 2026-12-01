@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:20:19+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+nan%",
+    "GOOGL": "+nan%",
+    "AAPL": "+nan%",
+    "MSFT": "+nan%",
+    "NVDA": "+nan%",
+    "META": "+nan%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "輝達強化AI晶片出口管制，強制追蹤海外部署防走私",
+          "core_summary": "輝達為遵守國家安全及出口管制法規，將強制美國境外AI雲端服務供應商採用其GPU管理工具Fleet Intelligence。此舉旨在防堵AI晶片被走私或違規轉運，強化對高階晶片流向的掌控。",
+          "expert_insight": "金融市場視角，這項政策將增加全球AI晶片供應鏈的不確定性，尤其對依賴輝達高階晶片的境外新興AI雲服務商構成經營挑戰，可能推升服務成本或促使市場尋求替代方案。",
+          "source_url": "https://www.ithome.com.tw/news/180908",
+          "tags": [
+            "AI晶片",
+            "出口管制",
+            "供應鏈",
+            "輝達"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "OpenAI反訴蘋果，控訴竊密與壟斷硬體合作夥伴",
+          "core_summary": "針對蘋果先前的挖角竊密指控，OpenAI已正式向法院提出反訴，指控蘋果阻止員工跳槽並刺探其未公開的AI硬體裝置。OpenAI更聲稱蘋果施壓硬體合作夥伴，阻撓其與OpenAI合作。",
+          "expert_insight": "金融市場視角，兩大科技巨頭的法律戰反映AI產業競爭的白熱化，可能影響雙方的聲譽與市場地位。若指控屬實，蘋果的行為恐引發反壟斷調查，進而影響其在AI硬體生態系的發展策略。",
+          "source_url": "https://www.ithome.com.tw/news/180882",
+          "tags": [
+            "科技巨頭",
+            "AI競爭",
+            "商業機密",
+            "反壟斷"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "歐元區AI職場採用率高，但投資落後美國成隱憂",
+          "core_summary": "歐洲央行研究顯示，歐元區職場AI採用率與美國相當，每日使用AI比例甚至更高，但整體AI投資規模卻遠遠落後美國。此差距恐導致歐元區在AI技術及基礎設施上對外國依賴加深。",
+          "expert_insight": "金融市場視角，投資不足將限制歐元區在AI領域的長期競爭力與創新能力，可能影響其經濟增長潛力及在全球科技版圖中的地位。這也預示了未來歐洲AI產業的資本支出將有巨大成長空間。",
+          "source_url": "https://www.ithome.com.tw/news/180875",
+          "tags": [
+            "AI投資",
+            "歐元區",
+            "科技競爭",
+            "經濟影響"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "英國金融沙盒成功測試AI代理直接付款，銀行控管風險",
+          "core_summary": "英國FCA的沙盒計畫傳來成果，金融科技業者TrueLayer利用AI代理首次在英國透過銀行帳戶完成零售商付款。銀行將根據消費者預設的支出限制，對AI代理的交易進行控管，以確保風險可控。",
+          "expert_insight": "金融市場視角，此試驗為AI代理在金融服務領域的實際應用奠定基礎，顯示未來智慧助理可能直接參與支付決策。這將加速金融自動化，但也要求銀行重新思考風險管理和合規框架。",
+          "source_url": "https://www.ithome.com.tw/news/180901",
+          "tags": [
+            "AI代理",
+            "金融科技",
+            "支付創新",
+            "監理沙盒"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "阿聯推出國家級Agentic AI戰略，加速政府AI應用生態系",
+          "core_summary": "阿拉伯聯合大公國（UAE）批准Agentic AI政府策略，同時核准建立FedAI技術生態系。此舉旨在為政府機關提供共用基礎，加速開發、採用與運行AI代理解決方案。",
+          "expert_insight": "教育科技視角，政府層級推動Agentic AI將創造大量需求與應用場景，促使相關AI人才培養和教育課程發展，同時也為AI技術在公共服務領域的教育與培訓帶來創新機會。",
+          "source_url": "https://www.ithome.com.tw/news/180894",
+          "tags": [
+            "AI代理",
+            "國家戰略",
+            "政府應用",
+            "中東科技"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Vercel Workflow SDK更新，AI代理工作流延遲大幅縮短92%",
+          "core_summary": "Vercel發布Workflow SDK 5.8，重新設計工作流程引擎並導入推測執行機制，將步驟間延遲從85毫秒降至7毫秒。這項改進大幅提升了大量平行任務及AI代理多輪執行的效率。",
+          "expert_insight": "媒體設計視角，工作流程引擎的效率提升對需要快速迭代和即時預覽的生成式AI應用至關重要，例如自動化影片剪輯、互動式內容生成等。更低的延遲將使設計師能更流暢地運用AI工具進行創作。",
+          "source_url": "https://www.ithome.com.tw/news/180903",
+          "tags": [
+            "開發者工具",
+            "AI代理",
+            "工作流程",
+            "效率提升"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "開源AI影片剪輯工具AutoClip，一鍵生成短片媲美專業軟體",
+          "core_summary": "AutoClip是一款開源、本地優先的AI影片剪輯桌面工具，能將長影片自動剪輯成適合社群媒體的短片。它提供字幕、封面和發布文案生成等功能，旨在成為OpusClip的免費替代方案。",
+          "expert_insight": "媒體設計視角，此工具的出現降低了影片內容創作的門檻，讓更多個人創作者或小型團隊能高效產出短影音。其開源性質也鼓勵社群協作，加速AI在創意工作流中的應用普及。",
+          "source_url": "https://github.com/zhouxiaoka/autoclip",
+          "tags": [
+            "生成式AI",
+            "影片剪輯",
+            "開源工具",
+            "內容創作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [],
+      "fallback_note": "本日教育科技無新政策或產品上線,K-12 與大專端持續整合 AI 助教。"
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Rust打造開源Nvidia GPU驅動Nvdriver，挑戰獨佔現狀",
+          "core_summary": "一款名為Nvdriver的開源Rust語言Linux核心驅動程式，正嘗試以乾淨室（clean-room）工程方式為Nvidia GPU提供支援。這項開發旨在為Nvidia長期封閉的驅動生態帶來開源替代方案。",
+          "expert_insight": "底層架構視角，這對開源社群及AI研究者而言意義重大，可能打破Nvidia在GPU軟體棧的獨佔局面，促進硬體驅動的透明度與客製化。長期來看，有助於AI模型在更多環境下的部署與優化。",
+          "source_url": "https://github.com/QuixiAI/nvdriver",
+          "tags": [
+            "Nvidia",
+            "GPU驅動",
+            "開源",
+            "Rust"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Linux核心重大漏洞NFS2Root曝光，近12年版本皆受高危影響",
+          "core_summary": "資安公司OpenSec揭露Linux核心nfsd元件存在重大漏洞NFS2Root，攻擊者可在無需驗證下取得Root權限。此弱點自2014年Linux 3.16引入，影響廣泛，嚴重程度達CVSS 9.8分。",
+          "expert_insight": "金融市場視角，此高危漏洞對全球依賴Linux伺服器運行的金融機構構成嚴重資安威脅，可能導致數據洩露或系統癱瘓。企業需緊急評估並修補，以防範潛在的財務損失和信譽損害。",
+          "source_url": "https://www.ithome.com.tw/news/180900",
+          "tags": [
+            "Linux漏洞",
+            "NFS",
+            "資安威脅",
+            "開源基礎"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "vLLM社群維護華為昇騰硬體外掛，推動AI模型部署多樣性",
+          "core_summary": "vLLM專案推出由社群維護的硬體外掛vllm-ascend，專為在華為昇騰（Huawei Ascend）系列AI處理器上運行vLLM提供支援。此舉旨在擴展vLLM在大模型推理加速上的硬體兼容性。",
+          "expert_insight": "底層架構視角，這標誌著AI模型部署生態系正朝向多元硬體架構發展，降低對單一供應商的依賴。對於媒體設計領域，更廣泛的硬體支援意味著更多元、更具成本效益的生成式AI服務部署選項。",
+          "source_url": "https://github.com/vllm-project/vllm-ascend",
+          "tags": [
+            "vLLM",
+            "華為昇騰",
+            "AI硬體",
+            "開源"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "柏克萊研究示警：AI降低網罪門檻，助長詐騙與身分冒用",
+          "core_summary": "加州大學柏克萊分校研究指出，AI並非創造新攻擊手法，而是讓既有詐騙和身分冒用變得更易執行、成本更低，且偽造的訊息及影音更具說服力，恐導致大規模詐騙風險。",
+          "expert_insight": "金融市場視角，這項研究對金融產業資安防護構成嚴峻挑戰，因AI能生成更逼真的假訊息和Deepfake，員工和客戶更容易受騙，導致資產損失。金融機構需加強AI防詐騙技術與員工教育。",
+          "source_url": "https://www.ithome.com.tw/news/180867",
+          "tags": [
+            "AI倫理",
+            "網路犯罪",
+            "詐騙",
+            "資安"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "美國探討醫療AI照護模式給付新制，將AI納入日常醫療流程",
+          "core_summary": "美國醫療保險與醫療補助服務中心（CMS）公布藍圖，探索AI照護服務的新給付方式。未來AI可能承擔部分照護工作，因此需設計新的給付制度，以病人健康改善和醫療成本降低為核心。",
+          "expert_insight": "教育科技視角，將醫療AI納入給付制度，將加速醫療專業人員的AI技能培訓需求，推動醫學教育與實踐的轉型。同時，這也為開發以AI為基礎的健康教育和遠距照護解決方案創造巨大市場潛力。",
+          "source_url": "https://www.ithome.com.tw/news/180896",
+          "tags": [
+            "醫療AI",
+            "政策規範",
+            "照護模式",
+            "給付制度"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google新增搜尋紀錄AI訓練控制，提升用戶資料隱私權",
+          "core_summary": "Google推出新的資料管理設定，允許用戶選擇不讓其搜尋、地圖和購物歷史用於AI模型訓練。此舉旨在賦予用戶更多隱私權控制權，平衡個性化服務與資料利用。",
+          "expert_insight": "法律倫理視角，此功能回應了社會對AI資料隱私的擔憂，是科技巨頭在用戶資料使用透明度和控制權方面的重要進步。這有助於建立用戶對AI服務的信任，也為其他企業樹立了資料倫理的標準。",
+          "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "tags": [
+            "AI倫理",
+            "資料隱私",
+            "Google",
+            "用戶控制"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
