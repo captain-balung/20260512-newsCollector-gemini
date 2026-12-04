@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:39:32+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+nan%",
+    "GOOGL": "+nan%",
+    "AAPL": "+nan%",
+    "MSFT": "+nan%",
+    "NVDA": "+nan%",
+    "META": "+nan%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "高盛證實AI開始對美國就業市場造成首波衝擊",
+          "core_summary": "金融巨頭高盛觀察到美國就業市場出現AI取代人力的初步跡象，顯示生成式AI與自動化技術正逐漸從企業效率工具轉化為實質勞動結構的改變。",
+          "expert_insight": "從金融市場與教育科技視角來看，這預示著白領工作與入門職缺將面臨結構性洗牌，教育與培訓機構必須加速推動「AI協作與高階技能轉型」，以因應未來勞動市場的劇烈變動。",
+          "source_url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+          "tags": [
+            "金融市場",
+            "就業衝擊",
+            "教育轉型"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "歐盟認定Meta防堵詐騙不力，最高恐罰全球營收6%",
+          "core_summary": "歐盟執委會初步調查認定Meta未能有效保護FB及IG用戶免受詐騙廣告侵害，違反《數位服務法》，若最終確認違規將面臨高額重罰。",
+          "expert_insight": "從媒體設計與法規合規視角來看，社群平台對廣告內容的審查責任已提升至法律紅線，企業在數位行銷與內容投放上必須更加嚴謹防範AI偽造與詐騙內容。",
+          "source_url": "https://www.ithome.com.tw/news/181009",
+          "tags": [
+            "數位服務法",
+            "法規遵循",
+            "社群媒體"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "AWS推出Greenlight，將企業規範轉為AI代理人行為政策",
+          "core_summary": "AWS於re:Invent大會推出自動推理服務AWS Greenlight預覽版，可將企業規範轉換為可執行政策，利用數學邏輯檢查衝突並由獨立引擎阻擋違規操作。",
+          "expert_insight": "從教育科技與開發者工具視角來看，這解決了AI代理在企業落地時的信任與合規痛點，讓開發團隊能安全地將複雜工作流程交由AI代理自動化執行。",
+          "source_url": "https://www.ithome.com.tw/news/181002",
+          "tags": [
+            "AI代理",
+            "AWS",
+            "開發者工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "GitHub Actions安全新制生效，強化公開儲存庫高權限防護",
+          "core_summary": "GitHub自12月2日起實施安全新制，在未設定適用事件政策的公開儲存庫中，預設封鎖由pull_request_target觸發的工作流程，防範外部惡意程式碼在高效能環境執行。",
+          "expert_insight": "從開發者工具視角來看，開源供應鏈的安全防線已從程式碼掃描延伸至CI/CD工作流程的權限控管，能有效降低AI協作與自動化腳本帶來的潛在資安漏洞。",
+          "source_url": "https://www.ithome.com.tw/news/181006",
+          "tags": [
+            "GitHub",
+            "資安防護",
+            "軟體供應鏈"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "開源AI短片剪輯工具AutoClip讓長影音一鍵生成短片",
+          "core_summary": "開源桌面工具AutoClip主打本地優先的AI剪輯與MCP伺服器支援，能自動將播客、訪談與課程等長影音裁剪為短片，並自動生成字幕、封面與多平台發布文案。",
+          "expert_insight": "從媒體設計視角來看，此類開源本地化工具大幅降低了影音創作者的後期製作成本，讓教育工作者與內容團隊能更高效地將長學術內容轉化為吸睛的短影音教材。",
+          "source_url": "https://github.com/zhouxiaoka/autoclip",
+          "tags": [
+            "媒體設計",
+            "AI剪輯",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "DaVinci Resolve Studio推出MCP伺服器整合套件",
+          "core_summary": "開發者推出針對DaVinci Resolve Studio的MCP伺服器整合工具，讓AI模型與外部代理能直接與專業級非線性剪輯軟體進行互動。",
+          "expert_insight": "從媒體設計視角來看，這標誌著專業影音後製正邁向AI代理原生整合時代，未來剪輯師可透過自然語言指令驅動複雜的調色與剪輯流程，極大化創作效率。",
+          "source_url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+          "tags": [
+            "媒體設計",
+            "影片剪輯",
+            "MCP"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Google推出醫療領域最先進開源模型MedGemma 2",
+          "core_summary": "Google發表MedGemma 2，作為支援代理式健康醫療AI（Agentic Health AI）的最新基礎開源模型，提供更先進的醫療數據理解與應用能力。",
+          "expert_insight": "從教育科技與醫療專業培訓視角來看，高品質的開源醫療領域模型能作為醫學教育與臨床決策輔助的重要基石，有助於推動次世代智慧醫療人才的實作模擬訓練。",
+          "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+          "tags": [
+            "教育科技",
+            "醫療AI",
+            "開源模型"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "GitHub熱門專案kordoc讓AI讀寫韓國公文書與各類辦公文件",
+          "core_summary": "開源工具kordoc支援將韓國公文書、HWP、PDF及掃描影像轉換為Markdown，並支援雙向轉化與格式保留編輯，提供完整的MCP伺服器與CLI介面。",
+          "expert_insight": "從教育科技與文書處理視角來看，這類在地化文件結構解析工具展示了AI在特定法規與公文格式處理上的精準應用，對政府機關與行政教育機構數位化轉型具高度參考價值。",
+          "source_url": "https://github.com/chrisryugj/kordoc",
+          "tags": [
+            "教育科技",
+            "文件處理",
+            "開源專案"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "MiniMax-M4原生多模態混合專家開源模型亮相",
+          "core_summary": "開源社群釋出MiniMax-M4，這是一個具備原生多模態能力且採用混合專家架構（MoE）的先進開源模型，在各項技術指標上引發開發者關注。",
+          "expert_insight": "從底層架構與開發者視角來看，開源MoE多模態模型的普及正在降低企業自建高效能AI應用的門檻，有助於推動邊緣運算與多元領域的深度客製化開發。",
+          "source_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "tags": [
+            "開源模型",
+            "多模態",
+            "底層架構"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "AWS首度支援Anthropic及OpenAI模型地端部署",
+          "core_summary": "AWS宣佈旗下全代管AI基礎設施服務AI Factories首度支援Anthropic與OpenAI模型，讓企業可透過Amazon Bedrock在自有資料中心執行推論。",
+          "expert_insight": "從金融市場與企業資安視角來看，此舉滿足了金融與政府機構對資料主權與法規遵循的嚴格要求，加速企業在確保隱私前提下導入頂尖生成式AI模型。",
+          "source_url": "https://www.ithome.com.tw/news/180990",
+          "tags": [
+            "AWS",
+            "地端部署",
+            "資安合規"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "行政院推打詐綱領3.0，擬擴大AI應用於跨案分析與事證蒐整",
+          "core_summary": "行政院通過新世代打擊詐欺策略行動綱領3.0，宣告將全面擴大AI在165受理、事證蒐整及跨案分析的應用，並設定詐欺案件與財損金額顯著下降的量化目標。",
+          "expert_insight": "此為重大台灣政府動態，從金融市場與社會治理視角來看，結合公私協力的AI打詐機制不僅能降低金融犯罪風險，也為臺灣數位金融環境奠定更安全的發展基礎。",
+          "source_url": "https://www.ithome.com.tw/news/180996",
+          "tags": [
+            "台灣政府動態",
+            "打擊詐欺",
+            "AI應用"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "美國政府聯合呼籲科技業加速採用後量子密碼學轉型",
+          "core_summary": "美國ONCD、NSA及CISA發布聯合聲明，證實多間AI業者發現現行密碼學弱點，並警告敵對勢力已開始蒐集加密資料，呼籲加速採用NIST的後量子密碼學標準。",
+          "expert_insight": "從金融市場與底層架構視角來看，量子運算威脅正逼迫全球數位基礎設施進行歷史性升級，金融機構與大型企業必須提前佈局PQC轉型以策資安萬全。",
+          "source_url": "https://www.ithome.com.tw/news/181008",
+          "tags": [
+            "資安防護",
+            "後量子密碼學",
+            "基礎設施"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
