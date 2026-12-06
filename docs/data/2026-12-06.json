@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:27:54+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "-2.64%",
+    "GOOGL": "-2.17%",
+    "AAPL": "Stable",
+    "MSFT": "-3.66%",
+    "NVDA": "-7.81%",
+    "META": "Stable"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "數產署釐清AI語音資料集爭議：示範語料未用於模型訓練並改採CC0釋出",
+          "core_summary": "針對臺灣語音辨識專案Taiwan Tongues ASR CE的開源語音資料集爭議，數發部數位產業署發布最新說明，證實公開資料集取自Mozilla Common Voice 22.0，僅作為開發者測試用的示範語料，並未用於專案的模型訓練，且已修正授權資訊改採CC0重新釋出。",
+          "expert_insight": "從教育科技與政府治理視角來看，此事件凸顯開源資料在教育研究與AI訓練中的授權合規重要性，釐清爭議有助於建立本土AI研發的信任基石。",
+          "source_url": "https://www.ithome.com.tw/news/181049",
+          "tags": [
+            "數產署",
+            "開源語料",
+            "政府動態"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "OpenAI與Anthropic發表聯合聲明：關注近期密碼學進展與量子安全防護",
+          "core_summary": "OpenAI與Anthropic共同發表聲明，指出線上加密技術出現部分弱點，並呼籲加速採用美國國家標準與技術研究院（NIST）的後量子密碼標準，以確保未來的系統安全。",
+          "expert_insight": "從金融市場與資訊安全視角切口，AI巨頭罕見跨界發聲警示密碼學風險，顯示金融交易與數位資產的底層安全正迎來結構性變局，值得高度關注。",
+          "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "tags": [
+            "資安",
+            "量子安全",
+            "加密技術"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "TradingAgents：邁向自主化金融研究的開源Agent系統",
+          "core_summary": "GitHub熱門專案TradingAgents旨在建構能夠進行自主金融研究的AI Agent系統，整合多重資料來源與分析能力，為量化投資與市場研究提供自動化解方。",
+          "expert_insight": "從金融市場與教育科技視角出發，這類代理工具正重塑金融研究的門檻，讓投資分析從傳統人力密集轉向高度自動化的AI協作模式。",
+          "source_url": "https://github.com/TauricResearch/TradingAgents",
+          "tags": [
+            "金融AI",
+            "TradingAgents",
+            "開源專案"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Trail-Code：為團隊中所有程式碼代理打造共享記憶庫",
+          "core_summary": "Trail-Code 專案為 Claude Code、Cursor 和 Codex 等主流程式碼代理提供統一的共享記憶庫，記錄程式碼地圖與團隊過往決策，讓AI代理能無縫接續開發進度。",
+          "expert_insight": "從媒體設計與開發協作視角來看，解決AI代理的「短期記憶」與專案脈絡斷層，是提升軟體工程與複雜數位專案產出效率的關鍵解方。",
+          "source_url": "https://github.com/trailhq/Trail-Code",
+          "tags": [
+            "開發者工具",
+            "AI Agent",
+            "團隊協作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "Editkin：具備結構化AI指令的本地優先開源影片編輯器",
+          "core_summary": "Editkin 提供可編輯的時間軸與結構化AI指令，主打本地優先（local-first）的影片剪輯體驗，讓創作者能透過直覺的代理指令高效完成影音內容製作。",
+          "expert_insight": "從媒體設計視角而言，結合結構化指令與本地端運算的影片編輯工具，大幅降低了專業影音製作的門檻，同時保障了創作者的資料隱私。",
+          "source_url": "https://github.com/Hao0321/Editkin",
+          "tags": [
+            "影音創作",
+            "本地優先",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Video-Shotcraft：為Claude Code與Codex打造的電影級AI影片分鏡技能",
+          "core_summary": "此開源專案提供專為 Claude Code 與 Codex 設計的AI影片分鏡技能，內含124個鏡頭食譜卡、150種動態預覽及音樂對齊等功能，支援導出至剪映等主流平台。",
+          "expert_insight": "從媒體設計與教育科技視角切入，這類將專業分鏡知識模組化（Skill-based）的工具，能協助非專業影像創作者快速產出具備電影級質感的商業宣傳片。",
+          "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "tags": [
+            "分鏡設計",
+            "Remotion",
+            "影音剪輯"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Hello-Agents：從零開始構建智慧體的原理與實踐教學資源",
+          "core_summary": "Datawhale 團隊推出的開源教程《从零开始构建智能体》，系統化梳理了AI Agent的底層原理、架構設計與落地實踐，協助開發者與學習者快速掌握智慧體開發。",
+          "expert_insight": "從教育科技視角來看，這類結構化的開源教材填補了理論與實作之間的鴻溝，是推動AI教育普及與工程人才培訓的重要優質資源。",
+          "source_url": "https://github.com/datawhalechina/hello-agents",
+          "tags": [
+            "教育科技",
+            "AI Agent",
+            "開源教程"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Claude-Obsidian：基於個人知識圖譜打造的自我組織AI第二大腦",
+          "core_summary": "結合 Obsidian 與 Claude Code 的開源專案，能自動讀取、連結並將任意來源的資料歸檔至純 Markdown 知識圖譜中，實現類似 Karpathy 的 LLM Wiki 實作模式。",
+          "expert_insight": "從教育科技與個人知識管理（PKM）視角出發，這類工具實現了真正的私有化AI知識助理，極大地提升了自主學習與研究文獻整理的生產力。",
+          "source_url": "https://github.com/AgriciDaniel/claude-obsidian",
+          "tags": [
+            "知識管理",
+            "Obsidian",
+            "教育應用"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "TokenSpeed：極速運作的次世代LLM推論引擎",
+          "core_summary": "TokenSpeed 是一個主打極致效能的開源大型語言模型（LLM）推論引擎，專為追求低延遲與高效能運算的AI應用場景所設計。",
+          "expert_insight": "從底層架構與金融/高頻應用視角來看，推論速度的突破直接決定了即時AI互動服務的商業可行性與運營成本結構。",
+          "source_url": "https://github.com/lightseekorg/tokenspeed",
+          "tags": [
+            "推論引擎",
+            "底層架構",
+            "開源模型"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Unsloth 更新支援本地執行與訓練多款前沿大模型與擴散模型",
+          "core_summary": "Unsloth 開源專案持續更新本地端圖形介面，現已全面支援執行與微調 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4 以及 FLUX 等多款主流大模型與多模態模型。",
+          "expert_insight": "從開源生態與開發者視角評析，Unsloth 持續降低模型微調的硬體門檻，對於推動邊緣AI（Edge AI）與企業私有化部署具有關鍵推動作用。",
+          "source_url": "https://github.com/unslothai/unsloth",
+          "tags": [
+            "模型微調",
+            "Unsloth",
+            "開源生態"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "巴西向Google追討YouTube上假冒AI醫生的賠償責任",
+          "core_summary": "針對YouTube平台上流傳大量利用AI生成的虛假醫生醫療建議影片，巴西當局正式向Google提出法律責任與索賠，引發全球對於平台內容監管與AI虛假資訊防範的強烈關注。",
+          "expert_insight": "從法律倫理與社會衝擊視角切入，這起事件標誌著各國政府正對生成式AI帶來的錯假醫療資訊祭出實質財務與法律懲罰，平台業者將面臨更嚴格的審查壓力。",
+          "source_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "tags": [
+            "法律責任",
+            "AI造假",
+            "平台監管"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "學術研究探討AI驅動的詐騙經濟：說服知識與消費者脆弱性賦權",
+          "core_summary": "最新學術研究深入分析由AI驅動的現代詐騙經濟，探討生成式技術如何提升詐騙訊息的說服力、擴大消費者脆弱性，並呼應數位防範教育的迫切需求。",
+          "expert_insight": "從社會衝擊與教育科技視角來看，AI技術的雙面刃特性在詐騙領域展露無遺，提升全民的數位思辨與AI防詐識讀能力已刻不容緩。",
+          "source_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "tags": [
+            "AI詐騙",
+            "數位思辨",
+            "社會衝擊"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
