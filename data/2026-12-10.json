@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:59:26+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "Stable",
+    "GOOGL": "-0.61%",
+    "AAPL": "-0.36%",
+    "MSFT": "Stable",
+    "NVDA": "-1.02%",
+    "META": "+2.69%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "OpenAI揭露AI推論耗電量，單次請求相當於電視運作2分鐘",
+          "core_summary": "OpenAI公布AI推論耗電與耗水研究，估算單次ChatGPT及Codex請求平均耗電量為2.9瓦時（Wh），直接耗水量則為0.97毫升，引發外界對算力擴張能源成本的關注。",
+          "expert_insight": "從金融市場與基礎設施視角來看，AI資料中心的龐大能耗不僅推高營運成本，更將左右未來能源供應鏈的資本支出與ESG合規審查。",
+          "source_url": "https://www.ithome.com.tw/news/181193",
+          "tags": [
+            "AI能耗",
+            "資料中心",
+            "OpenAI"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Meta Muse AI代理人在臺灣上線，全面整合至FB與Messenger",
+          "core_summary": "Meta宣布將個人版AI代理人Muse AI推向Facebook及Messenger，臺灣用戶也可直接使用，繼Google擴大Gemini agent後，社群巨頭加速推動AI助理普及。",
+          "expert_insight": "從媒體設計與市場脈動來看，社交平臺原生AI代理人的普及，將大幅改變內容分發與用戶互動模式，創作者與媒體必須適應新的演算法導向。",
+          "source_url": "https://www.ithome.com.tw/news/181196",
+          "tags": [
+            "Meta",
+            "AI代理人",
+            "社群平臺"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "OpenRouter年度報告：AI代理人占近8成token用量，開放權重模型成主流",
+          "core_summary": "AI模型聚合及推論路由平臺OpenRouter發布《2026年AI現況報告》，指出今年11月AI代理人已占該平臺79%的token用量，而開放權重模型的單周用量占比也攀升至78%。",
+          "expert_insight": "從開發者工具與金融市場視角觀察，AI應用的重心已正式從「基礎對話」轉向「自主代理人協作」，開源模型的崛起更顯著降低了企業導入的邊際成本。",
+          "source_url": "https://www.ithome.com.tw/news/181173",
+          "tags": [
+            "AI代理人",
+            "開源模型",
+            "OpenRouter"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源AI程式開發工具OpenCode支援15種影音格式並具備自動復原機制",
+          "core_summary": "開源AI程式開發工具OpenCode發布2.4.6版，允許AI代理人直接讀取影音檔案，並新增請求自動復原機制，避免因附件過多導致服務中斷。",
+          "expert_insight": "從教育科技與媒體設計角度來看，多模態資料的直接解析與錯誤自癒能力，能大幅降低非技術背景學習者與創作者在除錯與內容編排上的門檻。",
+          "source_url": "https://www.ithome.com.tw/news/181171",
+          "tags": [
+            "開發工具",
+            "多模態",
+            "開源"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "Niantic Spatial推出空間智慧模型Vega，城市級3D重建速度提升逾500倍",
+          "core_summary": "美國空間智慧業者Niantic Spatial推出專為實體AI打造的基礎模型Vega，整合3D空間重建與視覺定位能力，城市級重建速度提升逾500倍，鎖定工業巡檢與機器人應用。",
+          "expert_insight": "從媒體設計與空間運算視角分析，高效率的3D實景重建技術是建構元宇宙、沈浸式教育場景及虛擬協作空間的重要基石。",
+          "source_url": "https://www.ithome.com.tw/news/181198",
+          "tags": [
+            "空間智慧",
+            "3D重建",
+            "實體AI"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Google投資300萬美元支援伊利諾州建立量子運算Ready就業 workforce",
+          "core_summary": "Google透過Google.org投資300萬美元，旨在於新成立的伊利諾州量子公園培訓超過1.8萬名當地居民，以應對未來量子運算與科技產業的人才需求。",
+          "expert_insight": "從教育科技與人才培育視角來看，前瞻科技（如量子與AI）的普及需要產官學緊密共構課程與實作場域，才能消弭技術落地的人才斷層。",
+          "source_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+          "tags": [
+            "教育科技",
+            "量子運算",
+            "人才培育"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "EdSurge探討以同理心教授AI：協助學生化解恐懼並迎向職場準備",
+          "core_summary": "EdSurge專文探討教育工作者如何透過同理心與協作思維引導學生，協助其將對人工智慧的恐懼轉化為職場就緒的批判性思考與協作能力。",
+          "expert_insight": "在教育科技應用中，技術工具的導入必須伴隨心理與倫理層面的引導，培養學生與AI共處的自主學習能力是當前教育改革的核心。",
+          "source_url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+          "tags": [
+            "教育科技",
+            "AI素養",
+            "同理心教學"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "技鋼啟用首座AI算力中心GAIFA，積極跨足GPU算力租賃市場",
+          "core_summary": "技嘉科技旗下技鋼科技宣佈位於新北市土城的首座自有AI算力中心GAIFA正式啟用，提供裸機及GPU算力租賃服務，並規畫持續向南擴點。",
+          "expert_insight": "此為重大台灣產業動態，從金融與基礎設施視角來看，本土算力基建的建立有助於緩解企業對海外雲端依賴的資安與成本考量，強化台灣AI供應鏈韌性。",
+          "source_url": "https://www.ithome.com.tw/news/181210",
+          "tags": [
+            "算力中心",
+            "台灣政府動態",
+            "GPU租賃"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "Weight Space Labs發表Theta：直接以神經網路權重訓練的基礎模型",
+          "core_summary": "Weight Space Labs推出Theta，這是一個直接在神經網路權重上進行訓練的創新基礎模型，在Hacker News上引發高度關注與討論。",
+          "expert_insight": "從底層架構與開源模型視角切入，這類突破傳統token訓練框架、直接操作模型權重的研究，可能開啟模型融合與高效微調的新範式。",
+          "source_url": "https://weightspacelabs.ai/theta/",
+          "tags": [
+            "底層架構",
+            "神經網路",
+            "開源模型"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS，各界嚴陣以待",
+          "core_summary": "數位發展部資通安全署與美國CISA接連發出警告，指微軟IIS伺服器存有嚴重遠端程式碼執行漏洞NemesIIS（CVE-2026-142748），呼籲產官學界立即盤點修補。",
+          "expert_insight": "此為重大台灣政府與資安動態，從金融與企業營運視角來看，此類漏洞利用門檻低且擴散迅速，若未即時修補將直接癱瘓關鍵基礎設施與企業核心系統。",
+          "source_url": "https://www.ithome.com.tw/news/181191",
+          "tags": [
+            "台灣政府動態",
+            "資安漏洞",
+            "資安署"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "英國擬設社群媒體16歲年齡門檻，嚴格納管演算法與無限捲動功能",
+          "core_summary": "英國政府將社群媒體年齡限制法案提交國會，預計2027年起禁止未滿16歲兒少使用受管制的社群服務，管制範圍涵蓋推薦演算法與無限捲動等功能。",
+          "expert_insight": "從法律倫理與社會衝擊視角分析，此法案開創了針對「注意力經濟設計機制（如演算法推薦）」進行法律管制的先河，對全球平台設計與青少年數位福祉具指標意義。",
+          "source_url": "https://www.ithome.com.tw/news/181168",
+          "tags": [
+            "法規監管",
+            "社群媒體",
+            "演算法治理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
