@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T22:02:46+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+1.26%",
+    "GOOGL": "-1.15%",
+    "AAPL": "-0.81%",
+    "MSFT": "-0.38%",
+    "NVDA": "+1.56%",
+    "META": "+5.85%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "OpenAI 財務傳出營收成長趨緩警訊",
+          "core_summary": "外媒報導指出 OpenAI 面臨顯著的營收成長放緩，突顯其高度依賴新模型發布來維持商業動能的財務結構。這反映出當前基礎模型商業化面臨成本高昂與用戶成長邊際效益遞減的挑戰。",
+          "expert_insight": "從金融市場與資本視角來看，高昂的算力成本若未能伴隨等比級數的營收爆發，將迫使投資人重新評估生成式 AI 企業的估值模型與現金流健康度。",
+          "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "tags": [
+            "OpenAI",
+            "金融市場",
+            "商業模式"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "Vibe-Research：跨市場 AI 投研工作台登場",
+          "core_summary": "此專案為 A 股、美股與港股打造了整合 168 個數據端點的智能投研工作台，支援多種主流 AI 模型與訂閱。它提供自選與持倉、每日復盤、產業研報與個股深挖等完整金融數據服務。",
+          "expert_insight": "從金融市場視角切入，這類開源或模組化的 AI 投研工具正在 democratize（普及）專業級的數據分析能力，大幅降低機構與個人投資者的研究門檻。",
+          "source_url": "https://github.com/simonlin1212/Vibe-Research",
+          "tags": [
+            "金融科技",
+            "投研工具",
+            "開源專案"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "Shannon：主動式 AI 應用程式資安滲透測試工具",
+          "core_summary": "Shannon 是一款專為 Web 應用程式與 API 設計的 AI 滲透測試工具，能在程式碼階段分析攻擊向量並執行真實漏洞攻擊。這協助開發團隊在軟體進入生產環境前，主動防堵潛在資安威脅。",
+          "expert_insight": "從教育科技與企業培訓來看，將自動化攻擊驗證導入開發流程，能有效協助資安人員在實戰演練中快速提升防禦思維與應變能力。",
+          "source_url": "https://github.com/KeygraphHQ/shannon",
+          "tags": [
+            "資安",
+            "AI Agent",
+            "開發工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "MiniMax Code：兼顧成本與效能的程式碼大模型方案",
+          "core_summary": "MiniMax Code 旨在算力成本與注意力限制的雙重約束下，提供高效的程式碼生成與理解智慧。這為開發者在日常工程實作中提供更具經濟效益的模型選擇。",
+          "expert_insight": "從開發與部署視角來看，降低 Token 消耗與優化長文本注意力機制，是加速 AI 輔助軟體工程普及的關鍵技術突破。",
+          "source_url": "https://github.com/MiniMax-AI/minimax-code",
+          "tags": [
+            "程式碼生成",
+            "大模型",
+            "成本優化"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "HeyGen 開源 AI 影片編輯器 Hyperframes",
+          "core_summary": "由 HeyGen 推出的 Hyperframes 是一款開源 AI 影片編輯工具，支援開發者透過主流 AI 代理（如 Claude Code）進行影片編輯、自定義素材處理或一鍵渲染 MP4。",
+          "expert_insight": "從媒體設計視角來看，將程式碼介面與影音生成深度結合，預告了未來影音工作流將從「手動剪輯」全面轉向「腳本化與自動化編排」。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "影音生成",
+            "媒體設計",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "TableTop-Beamer：桌遊的大氣投影擴增實境專案",
+          "core_summary": "此專案利用投影對齊技術為桌上遊戲帶來沈浸式的動態環境投影與視覺特效，豐富了實體桌遊的互動體驗。它透過空間投影將數位資訊無縫融合於實體桌面之中。",
+          "expert_insight": "從媒體設計與互動體驗的角度出發，這種虛實整合的投影技術能為實體教學與互動娛樂帶來全新的沉浸式敘事空間。",
+          "source_url": "https://github.com/McFredward/TableTop-Beamer",
+          "tags": [
+            "互動設計",
+            "投影映射",
+            "多媒體"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Project NOMAD：離線優先的知識與教育伺服器",
+          "core_summary": "Project NOMAD 是一個將維基百科、數千本書籍、課程、地圖與本地 AI 整合至個人硬體的離線教育伺服器，讓用戶在完全無網路環境下也能獲取豐富學習資源。",
+          "expert_insight": "從教育科技視角切入，這類離線優先的架構完美解決了偏遠地區或網路受限環境下的數位落差，實現了真正的自主學習平權。",
+          "source_url": "https://github.com/Crosstalk-Solutions/project-nomad",
+          "tags": [
+            "教育科技",
+            "數位平權",
+            "離線AI"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "PageIndex：無需向量的無痛文件檢索與推理 RAG",
+          "core_summary": "PageIndex 提出了一種基於推理而非傳統向量資料庫的文件檢索與索引架構，能更精準地處理複雜文檔的上下文推理。這為建構大型知識庫提供了一條低維護成本的新途徑。",
+          "expert_insight": "在教育科技應用中，精確的文件推理與檢索能力是打造智慧學術助教、教材自動問答系統的核心關鍵，能大幅降低幻覺率。",
+          "source_url": "https://github.com/VectifyAI/PageIndex",
+          "tags": [
+            "RAG",
+            "知識管理",
+            "教育科技"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Google Research 推出時間序列基礎模型 TimesFM",
+          "core_summary": "Google Research 開源預訓練的時間序列基礎模型 TimesFM，專門用於高效且準確的時間序列預測任務。這填補了大型預訓練模型在連續數值預測領域的空白。",
+          "expert_insight": "從金融市場與大數據預測視角來看，強大的時間序列基礎模型能顯著提升高頻交易、經濟指標預測與供應鏈預判的精準度。",
+          "source_url": "https://github.com/google-research/timesfm",
+          "tags": [
+            "時間序列",
+            "Google",
+            "開源模型"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Hugging Face TRL：以強化學習訓練 Transformer 語言模型",
+          "core_summary": "Hugging Face 的 TRL（Transformer Reinforcement Learning）持續獲得高度關注，提供開發者使用強化學習（RL）技術訓練與對齊語言模型的完整 Python 框架。",
+          "expert_insight": "從底層架構來看，RL 訓練工具的普及降低了開發者調校專屬模型的門檻，是實現模型行為對齊與後訓練最佳化的核心基礎設施。",
+          "source_url": "https://github.com/huggingface/trl",
+          "tags": [
+            "強化學習",
+            "開源框架",
+            "大模型訓練"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "安碁資訊擴大資安佈局，推出 AI 紅隊安全評估服務",
+          "core_summary": "面對日趨險峻的全球資安態勢與攻擊自動化，安碁資訊宣佈推出 AI 紅隊安全評估與輔助進階紅隊演練服務，協助企業主動掌握資安弱點並縮小攻擊面。",
+          "expert_insight": "從企業合規與社會衝擊層面來看，隨著攻擊端全面導入 AI，企業必須透過主動式的紅隊演練來符合資安法規要求，並保障核心數位資產。",
+          "source_url": "https://www.ithome.com.tw/news/181251",
+          "tags": [
+            "資安防護",
+            "AI紅隊演練",
+            "台灣資安"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "User-Scanner：結合 MCP 協議的深度開源情報（OSINT）工具",
+          "core_summary": "這款結合原生 MCP 支援的 OSINT 工具能透過單一 Email 或帳號，分析超過 2720 個掃描向量，進行深入的數位足跡調查與資安研究。",
+          "expert_insight": "從數位隱私與法律倫理視角出發，這類強大的數位足跡挖掘工具在強化網路調查的同時，也再度引發了關於個人隱私邊界與合規監管的社會討論。",
+          "source_url": "https://github.com/kaifcodec/user-scanner",
+          "tags": [
+            "資安調查",
+            "數位隱私",
+            "開源情報"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
