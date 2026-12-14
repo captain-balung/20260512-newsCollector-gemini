@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T23:09:35+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+1.18%",
+    "GOOGL": "+1.76%",
+    "AAPL": "Stable",
+    "MSFT": "Stable",
+    "NVDA": "Stable",
+    "META": "Stable"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "Anthropic推Claude Duet主動式代理人，開放逾150國付費用戶",
+          "core_summary": "Anthropic宣布旗下主動式代理人Claude Duet正式結束研究預覽，全面開放給全球超過150國的付費用戶，強調具備更高自主性，能減少繁瑣的互動詢問。",
+          "expert_insight": "從金融市場與企業應用來看，AI代理人正加速從單純的聊天機器人轉型為具備自主執行能力的生產力工具，這將顯著重塑知識工作者的數位工作流程。",
+          "source_url": "https://www.ithome.com.tw/news/181270",
+          "tags": [
+            "AI代理",
+            "Anthropic",
+            "企業應用"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "美國擴大先進半導體與量子運算出口管制，納入晶片背面供電技術",
+          "core_summary": "美國商務部工業暨安全局（BIS）公布最新出口管制，新增4類涉及量子運算及先進半導體的全球管制品項，並首度納入晶片背面供電技術。",
+          "expert_insight": "此舉對全球半導體供應鏈與高科技資本市場將帶來深遠影響，進一步推高了先進製程與AI硬體的地緣政治合規成本。",
+          "source_url": "https://www.ithome.com.tw/news/181267",
+          "tags": [
+            "半導體",
+            "出口管制",
+            "金融市場"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "結合MCP與自動化管線，Blender迎來94項AI生產力開發技能",
+          "core_summary": "社群開源專案推出針對Cursor與Claude Code等工具的94項專業Blender技能，透過MCP架構建立從草模到引擎匯出的完整生產管線。",
+          "expert_insight": "對於媒體設計與3D內容創作領域而言，這類開源AI代理技能大幅降低了複雜專業軟體的操作門檻，實現高效率的自動化工作流程。",
+          "source_url": "https://github.com/arjun988/blender-skills",
+          "tags": [
+            "媒體設計",
+            "AI代理",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "IBM併購AuthMind，強化HashiCorp Vault對AI代理的身分安全防護",
+          "core_summary": "IBM宣布併購身分安全業者AuthMind，並將其監控與威脅偵測技術整合至HashiCorp Vault，助企業嚴管AI代理對資源的存取權限。",
+          "expert_insight": "隨著AI代理在企業內部頻繁調用API與機敏資料，身分安全與權限治理已成為防範資安漏洞的核心關鍵。",
+          "source_url": "https://www.ithome.com.tw/news/181239",
+          "tags": [
+            "資安防護",
+            "AI代理",
+            "企業IT"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "HeyGen開源AI影片編輯器Hyperframes，支援利用Claude Code自製與重混影片",
+          "core_summary": "HeyGen釋出開源AI影片編輯工具Hyperframes，允許用戶透過Claude Code等程式輔助工具編寫HTML並直接渲染為MP4，提供高度客製化的影片創作體驗。",
+          "expert_insight": "此開源工具打破了傳統影片剪輯軟體的限制，讓媒體設計師能透過程式碼與生成式AI快速打造互動式或動態影音內容。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "媒體設計",
+            "生成式影片",
+            "開源專案"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google更新SynthID Detector擴大支援C2PA內容憑證，推動Verify AI API",
+          "core_summary": "Google DeepMind宣布擴大SynthID隱形浮水印偵測技術，完整支援C2PA內容憑證，並全面上線Verify AI圖片驗證API，以強化數位內容的真偽辨識。",
+          "expert_insight": "在假訊息氾濫的時代，內容憑證與浮水印技術對於維護媒體公信力與數位版權具有不可或缺的產業防護價值。",
+          "source_url": "https://www.ithome.com.tw/news/181271",
+          "tags": [
+            "數位憑證",
+            "內容驗證",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "教育科技應設嚴格標準：家長對教室AI的信任危機與解方",
+          "core_summary": "EdSurge專文指出，儘管家長對課堂中的AI應用抱持戒心，但教育科技供應商若能證明其產品確實提升學習成效、保護學生數據並確保教師主導權，便能打破信任僵局。",
+          "expert_insight": "從教育科技視角來看，AI在校園的落地不能僅依賴技術炫技，必須以「學習成效證明」與「嚴格的隱私合規」作為市場推廣的底線。",
+          "source_url": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+          "tags": [
+            "教育科技",
+            "AI教學",
+            "資料隱私"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "教育部攜手國研院升級臺灣學研骨幹網路至400G，最高傳輸達1.6Tbps",
+          "core_summary": "教育部宣布與國研院國網中心及遠傳電信合作，將臺灣學研骨幹網路（TANet與TWAREN）全面升級至400Gbps，布建19個節點，全力支援大數據與AI科研傳輸需求。",
+          "expert_insight": "此項國家級教育基礎設施的升級，為全臺各級學校與研究機構參與大型AI運算及跨國科研合作奠定了穩固的網路基石。",
+          "source_url": "https://www.ithome.com.tw/news/181284",
+          "tags": [
+            "臺灣政府動態",
+            "教育科技",
+            "網路基建"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "文件檢索架構革新：PageIndex實現無向量的推理型RAG系統",
+          "core_summary": "開源社群推出PageIndex專案，透過全新的文件索引方式提供無需向量資料庫、基於推理機制的RAG（檢索增強生成）解決方案。",
+          "expert_insight": "此技術簡化了底層架構的複雜度，對於希望降低成本並提升準確度的企業內部知識管理系統提供了極具潛力的開源替代方案。",
+          "source_url": "https://github.com/VectifyAI/PageIndex",
+          "tags": [
+            "底層架構",
+            "RAG",
+            "開源模型"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "百度發表Unlimited-OCR，迎向單次長文本解析新時代",
+          "core_summary": "百度開源Unlimited-OCR工具，主打長文本與複雜版面的一次性解析能力，旨在克服傳統光學字元識別在長文件處理上的效能瓶頸。",
+          "expert_insight": "底層多模態辨識能力的提升，將大幅加速企業與研究機構將大量實體文件轉化為可供AI訓練與分析的高品質結構化數據。",
+          "source_url": "https://github.com/baidu/Unlimited-OCR",
+          "tags": [
+            "開源模型",
+            "OCR",
+            "底層架構"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "臺灣政府取得四大先進AI模型找出數千漏洞，明年全面推動CI原始碼弱點挖掘",
+          "core_summary": "數位發展部透露臺灣已獲美方同意取得Anthropic等四大先進資安AI模型，並已透過實測發現逾2千個高風險漏洞，將自明年1月起全面推動關鍵基礎設施（CI）原始碼漏洞挖掘。",
+          "expert_insight": "這項由政府主導的資安防禦升級，不僅展現了主權AI在資安防護上的戰略價值，也為國內資安產業與金融市場帶來了高度合規的新要求。",
+          "source_url": "https://www.ithome.com.tw/news/181277",
+          "tags": [
+            "臺灣政府動態",
+            "資安防護",
+            "AI模型"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "Anthropic研究警告：若不放慢研發，2028年底AI能力恐遠超頂尖人類專家",
+          "core_summary": "Anthropic旗下研究機構發表關於遞迴式自我改進（RSI）的研究，推估若未採取干預措施放慢研發，2028年底AI超越頂尖人類專家的機率將超過50%。",
+          "expert_insight": "此預警凸顯了法律、倫理與社會治理在AGI時代的迫切性，如何平衡技術創新與失控風險將是未來幾年全球政策制定的核心考驗。",
+          "source_url": "https://www.ithome.com.tw/news/181266",
+          "tags": [
+            "AI倫理",
+            "AGI",
+            "社會衝擊"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
