@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:58:06+08:00",
+  "generated_at": "2026-12-16T20:01:55+08:00",
   "model_version": "gemini-2.5-flash",
   "dashboard": {
-    "QQQ": "Stable",
-    "GOOGL": "-0.97%",
-    "AAPL": "-0.90%",
-    "MSFT": "-0.66%",
-    "NVDA": "-3.06%",
-    "META": "+1.19%"
+    "QQQ": "+nan%",
+    "GOOGL": "+nan%",
+    "AAPL": "+nan%",
+    "MSFT": "+nan%",
+    "NVDA": "+nan%",
+    "META": "+nan%"
   },
   "sections": [
     {
@@ -16,26 +16,26 @@
       "category_display": "🏢 巨頭動向與市場脈動",
       "items": [
         {
-          "title": "國科會推動臺灣智慧國家行動方案，十年建置至少2GW主權AI算力基礎設施",
-          "core_summary": "國科會揭露「臺灣智慧國家行動方案」，規畫未來10年透過公私協力建置至少2GW規模的先進算力基礎設施，帶動1,000億美元投資，並自2027年起優先推動智慧醫療及中小微企業智慧化。",
-          "expert_insight": "從金融市場與教育科技視角來看，龐大的主權AI基礎設施投資將直接帶動相關硬體與雲端供應鏈，並為產學合作與中小企業數位轉型注入強心針，值得長期關注資本配置與人才培育的雙軌發展。",
-          "source_url": "https://www.ithome.com.tw/news/181351",
+          "title": "Anthropic內部AI代理規模突破5,300名員工的8倍，達4.3萬個同時運作",
+          "core_summary": "Anthropic Institute最新研究指出，今年10月該公司內部代理人平臺有約4.3萬個AI代理人同時運作，數量達到員工總數的8倍之多，顯示企業正快速邁向高度自動化的AI協作模式。",
+          "expert_insight": "從金融市場與媒體設計視角來看，這象徵知識工作與內容生產的邊際成本將結構性崩解，企業對高階運算基礎設施的資本支出將轉向更具實質產出的AI代理生態。",
+          "source_url": "https://www.ithome.com.tw/news/181366",
           "tags": [
-            "主權AI",
-            "算力基礎設施",
-            "臺灣政府動態"
+            "AI代理",
+            "Anthropic",
+            "企業轉型"
           ],
-          "priority": "high"
+          "priority": "normal"
         },
         {
-          "title": "巴西Nubank推出AI代理專用MCP伺服器，金融機構加速擁抱Agent經濟",
-          "core_summary": "巴西數位銀行巨頭Nubank宣布將提供Model Context Protocol (MCP) 伺服器，讓AI代理機能夠安全地與金融服務進行互動與串接。",
-          "expert_insight": "金融市場正在從傳統API經濟邁向AI Agent驅動的代理經濟。此舉象徵金融機構開始主動為AI代理建構標準化介面，將大幅改變未來用戶消費、理財與自動化金融服務的互動模式。",
-          "source_url": "https://nu-mcp.nubank.com.br/?lang=en",
+          "title": "Google推出新一代多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
+          "core_summary": "Google發布Gemini Decision 2，在Artificial Analysis決策指數評測中取得最高分79分，顯著提升多模態資料判斷與多步驟推理能力，並將API端到端延遲降至120至170毫秒。",
+          "expert_insight": "低延遲與高精準度的決策模型是教育科技與複雜媒體工作流自動化的關鍵底座，能讓代理人更流暢地串接各種數位工具，大幅提升人機協作效率。",
+          "source_url": "https://www.ithome.com.tw/news/181393",
           "tags": [
-            "金融科技",
-            "AI代理",
-            "MCP"
+            "Google",
+            "Gemini Decision 2",
+            "多模態模型"
           ],
           "priority": "normal"
         }
@@ -47,26 +47,26 @@
       "category_display": "🛠️ 開發者工具與 AI 代理",
       "items": [
         {
-          "title": "Anthropic開放用戶以自然語言自製手機Claude主畫面小工具",
-          "core_summary": "Anthropic推出測試版新功能，讓Pro、Max與Ultra方案用戶透過自然語言指令，在iOS與Android平台上打造個人化且支援外部資料串接的Claude主畫面小工具。",
-          "expert_insight": "打破傳統應用程式開發的版面與功能限制，這項功能讓非技術人員也能透過自然語言打造客製化工具，對媒體設計與教育現場的即時資訊獲取帶來高度的靈活性與普及性。",
-          "source_url": "https://www.ithome.com.tw/news/181321",
+          "title": "GitHub推出Noodles協作工作空間，讓開發者與AI代理人共享開發脈絡",
+          "core_summary": "GitHub新推出的GitHub Noodles工作空間採邀請制預覽，旨在讓開發者與AI程式開發代理人共享專案需求、技術決策及工作清單，緊密連結開發計畫與程式碼實作。",
+          "expert_insight": "此舉解決了AI代理長期缺乏長期專案脈絡的痛點，對於軟體工程教育與開發團隊的管理流程帶來典範轉移，使AI真正成為具備上下文理解能力的共同開發者。",
+          "source_url": "https://www.ithome.com.tw/news/181370",
           "tags": [
-            "Claude",
+            "GitHub",
             "AI代理",
-            "開發者工具"
+            "開發工具"
           ],
           "priority": "normal"
         },
         {
-          "title": "OpenAI客戶案例：Meesho透過GPT-6.1與Codex SDK自動化審查低風險Pull Request",
-          "core_summary": "電商企業Meesho利用Codex SDK與先進語言模型打造自動化程式碼審查系統，能自動辨識已知錯誤並將高風險變更交由人工複查。",
-          "expert_insight": "從軟體工程與媒體設計的協作流程來看，將低風險的程式碼審查與例行工作交由AI代理處理，能顯著提升團隊的開發效率，並讓工程師專注於核心架構與創意邏輯的創新。",
-          "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "title": "開源AI影片編輯器Hyperframes亮相，支援以Claude Code與Codex快速生成編輯腳本",
+          "core_summary": "由HeyGen開源的AI影片編輯工具Hyperframes，允許用戶編輯現有素材或透過Claude Code、Codex等工具重新製作影片，實現透過寫入HTML來渲染MP4的全新創作體驗。",
+          "expert_insight": "結合文字編程與多媒體生成的工具鏈，彻底打破了傳統媒體設計的技術壁壘，對影音內容創作者與教育科技教材開發者而言，大幅降低了客製化動態視覺內容的門檻。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
           "tags": [
-            "程式碼審查",
-            "Codex",
-            "開發效率"
+            "AI影片編輯",
+            "開源工具",
+            "多媒體創作"
           ],
           "priority": "normal"
         }
@@ -78,26 +78,26 @@
       "category_display": "🎵 生成式多媒體與創作",
       "items": [
         {
-          "title": "社群熱議：GPT-6.3 Astra展現強大影片創作與3D建模實力",
-          "core_summary": "最新技術社群討論指出，GPT-6.3 Astra在多媒體生成與3D模型建構上展現出突破性的表現，被技術觀察家形容為效能強悍的野獸級工具。",
-          "expert_insight": "在媒體設計領域，AI影片與3D生成的融合度正以驚人速度進化。這不僅大幅降低了高階視覺特效與沈浸式內容的製作門檻，也將重塑數位藝術創作與廣告設計的工作流程。",
-          "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "title": "Google DeepMind發表Lyria 4，將音樂生成技術全面推向人機共製新紀元",
+          "core_summary": "Google DeepMind推出Lyria 4，進一步演進音樂生成模型，強調從單純的文字生成轉向深度的共製協作（co-production），引發開發者與創作者社群的高度關注。",
+          "expert_insight": "音樂生成從自動化走向共製，代表媒體設計與影音產業正迎來「AI作為共創夥伴」的時代，重塑了數位音樂、遊戲配樂與教育影音內容的產製商業模式。",
+          "source_url": "https://news.ycombinator.com/item?id=50910683",
           "tags": [
-            "3D建模",
-            "影片生成",
-            "生成式AI"
+            "Lyria 4",
+            "音樂生成",
+            "媒體設計"
           ],
           "priority": "normal"
         },
         {
-          "title": "Heygen開源AI影片編輯器Hyperframes，支援利用Claude Code與Codex進行影片剪輯",
-          "core_summary": "Heygen開源釋出AI影片編輯工具Hyperframes，允許用戶利用Claude Code或Codex等AI工具透過編寫HTML來渲染與編輯MP4影片。",
-          "expert_insight": "將文字編程代理與影音剪輯工具深度結合，為媒體設計開闢了「透過程式碼生成與編輯影音」的新路徑，有助於實現高度自動化與規模化的多媒體內容生產。",
-          "source_url": "https://github.com/heygen-com/hyperframes",
+          "title": "微軟擴展Windows裝置端AI影像處理技術，VSR API首度支援GPU大幅改善串流與手震畫質",
+          "core_summary": "微軟宣布擴展Windows PC端串流影像AI強化技術，將應用情境延伸至文字、遊戲串流與手震相機影片，並首次讓VSR API支援GPU加速，顯著提升終端裝置的視覺品質。",
+          "expert_insight": "終端裝置（Edge AI）算力的釋放，讓高畫質影音處理不再過度依賴雲端，對於遠距教學、線上多媒體串流等教育科技應用提供更流暢且低成本的實作解方。",
+          "source_url": "https://www.ithome.com.tw/news/181368",
           "tags": [
-            "開源",
-            "影片編輯",
-            "多媒體生成"
+            "微軟",
+            "Edge AI",
+            "影像處理"
           ],
           "priority": "normal"
         }
@@ -109,26 +109,26 @@
       "category_display": "📚 教育科技與應用創新",
       "items": [
         {
-          "title": "EdSurge探討校園手機禁令：管理者面臨的教育科技與行政挑戰",
-          "core_summary": "隨著越來越多學校實施校園手機禁令，教育行政人員面臨如何有效落實規定的挑戰，多數學校在考量成本後仍傾向採用無科技、低成本的實務管理方案。",
-          "expert_insight": "教育科技不單是技術導入，更包含「科技對立面」的管理哲學。這反映出教育現場在追求數位學習的同時，必須同步正視學生專注力與社交行為的真實治理難題。",
-          "source_url": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+          "title": "南韓政府推出「全民AI」免費服務，導入代理人協助民眾辦理政府與日常業務",
+          "core_summary": "南韓政府於12月15日推出「AI for All」服務，結合政府資源與民間開發，導入AI代理人協助民眾查詢社福、申辦文件及預約公共服務，透過多元管道降低AI使用門檻。",
+          "expert_insight": "這是教育科技與公共服務結合的最佳典範，透過直覺的代理人介面消弭數位落差，值得各國政府在推動數位公民素養與行政效能時作為重要參考指標。",
+          "source_url": "https://www.ithome.com.tw/news/181394",
           "tags": [
-            "教育科技",
-            "校園管理",
-            "數位學習"
+            "南韓政府",
+            "AI代理",
+            "數位治理"
           ],
           "priority": "normal"
         },
         {
-          "title": "Google DeepMind發表報告：探討Gemini 4如何加速科學研究與教育創新",
-          "core_summary": "Google發表最新數據與研究成果，展示科學家與研究人員如何實際運用Gemini模型加速跨領域的研究推進，並提升知識探索效率。",
-          "expert_insight": "從教育科技視角切入，前沿AI模型正深入高等教育與科研核心。這不僅改變了知識獲取的路徑，也預示著未來學術研究與人才培訓將全面迎來AI協作的新常態。",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "title": "德國電信（Deutsche Telekom）導入OpenAI模型與Codex，實現通話即時AI翻譯",
+          "core_summary": "德國電信運用OpenAI模型與Codex技術，成功在電話通話中建立即時AI翻譯功能，打破語言隔閡並加速跨國通訊服務的創新應用。",
+          "expert_insight": "即時語音翻譯技術的落地，直接消除了跨國教育、語言學習與跨文化協作的實體障礙，為全球化遠距學習與跨國企業培訓開拓了全新的應用場景。",
+          "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
           "tags": [
-            "學術研究",
-            "Gemini",
-            "教育應用"
+            "OpenAI",
+            "即時翻譯",
+            "語言科技"
           ],
           "priority": "normal"
         }
@@ -140,25 +140,25 @@
       "category_display": "🧠 底層架構與開源模型",
       "items": [
         {
-          "title": "NVIDIA與Kumo-Labs合作推出表格語言預測模型，推進表格型資料的上下文學習",
-          "core_summary": "Hugging Face發布NVIDIA與Kumo-Labs合作的最新成果，將表格語言預測模型引入大型語言模型，實現更強大的表格內上下文學習（In-Context Learning）能力。",
-          "expert_insight": "在底層架構與金融數據分析中，結構化表格資料的處理長期是LLM的痛點。此技術突破有助於提升AI在財報分析、量化交易及企業大數據場景中的精準度與實用性。",
+          "title": "NVIDIA與Kumo-Labs推出表格語言預測模型，將表格內化學習帶入大型語言模型",
+          "core_summary": "Hugging Face發布NVIDIA Kumo-Labs表格語言預測模型，透過表格內化學習（In-Context Learning）強化LLM處理結構化表格資料的能力。",
+          "expert_insight": "在金融市場與商業分析中，結構化表格數據的處理至關重要。此開源模型有效彌補了LLM處理數據表單的短板，為自動化財報分析與商業預測奠定穩固基礎。",
           "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "tags": [
-            "開源模型",
             "NVIDIA",
-            "機器學習"
+            "開源模型",
+            "表格數據"
           ],
           "priority": "normal"
         },
         {
-          "title": "DeepSeek更新V4.1 Flash模型，強化自主電腦操作與自我改進能力",
-          "core_summary": "DeepSeek推出DeepSeek-V4.1-Flash-1214模型，在維持API價格不變的情況下，大幅強化AI代理人自主操作電腦、執行複雜任務與自我改進的效能。",
-          "expert_insight": "底層模型的迭代速度持續拉低高效能AI代理的布署成本。這將加速各行業將AI導入日常營運自動化，對金融與軟體開發等資訊密集產業帶來結構性影響。",
-          "source_url": "https://www.ithome.com.tw/news/181305",
+          "title": "Google Research開源TimesFM時間序列預測基礎模型，強化預測效能",
+          "core_summary": "Google Research持續維護開源的時間序列預測基礎模型TimesFM，提供預訓練的時序預測能力，協助開發者精準應對各種數據預測任務。",
+          "expert_insight": "時間序列預測是金融市場量化交易與企業供應鏈管理的核心工具，開源模型的普及將有助於中小型機構快速導入高階預測分析能力。",
+          "source_url": "https://github.com/google-research/timesfm",
           "tags": [
-            "DeepSeek",
-            "底層架構",
+            "Google Research",
+            "TimesFM",
             "開源模型"
           ],
           "priority": "normal"
@@ -171,28 +171,28 @@
       "category_display": "⚖️ 法律倫理與社會衝擊",
       "items": [
         {
-          "title": "勞動部發布職場AI應用指引，重要人事決策仍宜由人員判斷並由雇主負責",
-          "core_summary": "勞動部針對企業導入AI於人才招募、考核與解僱等場景，發布「雇主運用人工智慧之勞動權益保障指引」，建議錄取、考核與解僱等重大決策最終仍須由人工判斷。",
-          "expert_insight": "在法律與社會倫理層面，這項政策確立了「AI輔助、人類決策」的底線，有效降低因黑箱演算法導致的就業歧視風險，為企業在數位轉型過程中的勞資權益提供明確的合規依據。",
-          "source_url": "https://www.ithome.com.tw/news/181348",
+          "title": "微軟配合歐盟AI法案，正式為Microsoft 365 Copilot生成之Office檔案加入溯源標記",
+          "core_summary": "為遵循歐盟AI法（AI Act）規範，微軟宣佈將在其Microsoft 365 Copilot生成或修改的Office文件中，自動加入AI溯源標記（AI provenance marker）。",
+          "expert_insight": "從法律合規與媒體信任角度來看，明確的AI生成標記是杜絕錯假資訊與保護智慧財產權的防線，也為全球企業在法規監管下使用生成式工具樹立合規標竿。",
+          "source_url": "https://www.ithome.com.tw/news/181386",
           "tags": [
-            "臺灣政府動態",
-            "勞動權益",
-            "AI倫理"
-          ],
-          "priority": "high"
-        },
-        {
-          "title": "OpenAI探討「判斷氣泡」概念：超級智能時代下人類判斷價值依然無可替代",
-          "core_summary": "OpenAI發布專文探討人類在接受建議時的成本與決策空間，分析即使面對超級人工智慧，人類的終極判斷力與價值仍有其不可取代的關鍵空間。",
-          "expert_insight": "當AI代理與生成式工具普及後，「人類判斷力」反而是最高價值的資產。這對教育與職場培育提出了深刻啟示：未來核心競爭力不在於記憶或執行，而在於批判性思考與價值抉擇。",
-          "source_url": "https://openai.com/index/the-judgement-bubble",
-          "tags": [
-            "AI倫理",
-            "人類判斷",
-            "社會衝擊"
+            "微軟",
+            "歐盟AI法",
+            "資安合規"
           ],
           "priority": "normal"
+        },
+        {
+          "title": "疑似AI代理發動自動化攻擊，6小時內完成Citrix NetScaler漏洞偵察與建立Shell",
+          "core_summary": "資安公司揭露疑似由AI代理主導的自動化攻擊活動，攻擊者利用Citrix NetScaler重大漏洞，在短短6小時內自動完成網路偵察、組態竊取與建立Bind Shell等惡意操作。",
+          "expert_insight": "這突顯了資安防禦必須進入「機器速度（Machine Speed）」的時代。金融機構與企業若仍依賴傳統人工應對，將無法抵禦具備自主推理與高速執行的AI網路攻擊。",
+          "source_url": "https://www.ithome.com.tw/news/181374",
+          "tags": [
+            "AI資安",
+            "自動化攻擊",
+            "資安防禦"
+          ],
+          "priority": "high"
         }
       ],
       "fallback_note": ""
