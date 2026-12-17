@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:49:58+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+1.98%",
+    "GOOGL": "+1.31%",
+    "AAPL": "-0.34%",
+    "MSFT": "Stable",
+    "NVDA": "+3.41%",
+    "META": "+3.07%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "Google發布全雙工Gemini Live Duplex 1，同步支援看聽講互動",
+          "core_summary": "Google推出首款全雙工模型Gemini Live Duplex 1，具備同步看、聽、講的即時互動能力，並同步向全球推展Gemini Live 1語音對話服務。",
+          "expert_insight": "從媒體設計與互動體驗視角來看，全雙工多模態模型的成熟將大幅降低語音與視覺化介面的開發門檻，開啟更直覺的AI原生應用。",
+          "source_url": "https://www.ithome.com.tw/news/181422",
+          "tags": [
+            "Google",
+            "多模態",
+            "Gemini"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "愛信報告顯示生成式AI行動數據流量在18個月內激增至5倍",
+          "core_summary": "根據愛信最新行動趨勢報告，生成式AI相關的行動數據流量在短短18個月內飆升至原來的5倍，且上行傳輸需求也隨之顯著增加。",
+          "expert_insight": "從金融市場與基礎建設視角切入，此數據凸顯AI應用正從單純的文字輸出轉向高頻率、雙向的多模態互動，將直接帶動電信與雲端基礎設施的資本支出成長。",
+          "source_url": "https://www.ithome.com.tw/news/181430",
+          "tags": [
+            "行動數據",
+            "生成式AI",
+            "基礎設施"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Meta擬自2027年起依職能實施AI token使用額度控管以控制成本",
+          "core_summary": "傳出Meta內部公告將自2027年1月起，依工程與硬體等職能類別實施AI token使用額度限制，以在維持工作效率的同時有效控制龐大的AI維運成本。",
+          "expert_insight": "從金融與企業營運視角來看，這標誌著大型科技公司正從「不計成本衝刺AI能力」轉向「精細化ROI控管」，AI預算將面臨更嚴格的財務審查。",
+          "source_url": "https://www.ithome.com.tw/news/181410",
+          "tags": [
+            "Meta",
+            "AI成本",
+            "企業治理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "Claude網路請求量佔比過半，躍居AI代理人之首",
+          "core_summary": "Cloudflare公布年度報告指出，Anthropic的Claude在今年9月超越ChatGPT，成為網頁請求量最大的AI代理人，10至11月平均占比突破五成。",
+          "expert_insight": "從開發者工具視角來看，這反映出以Claude為核心的Agent工作流正迅速滲透至各類自動化系統，成為開發者串接外部工具的首選生態。",
+          "source_url": "https://www.ithome.com.tw/news/181418",
+          "tags": [
+            "Claude",
+            "AI代理",
+            "Cloudflare"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Anthropic與Arm擴展模型硬體標準，推動AI代理人操作實體設備",
+          "core_summary": "Anthropic與Arm宣布擴展模型硬體標準（MHS）合作，賦能AI代理人更安全地操作醫療器材、機器人等各類實體硬體裝置。",
+          "expert_insight": "從教育科技與實用場景來看，當AI代理人開始與IoT及實體硬體深度整合，跨領域的自動化教學與實驗室操作將迎來全新的互動可能。",
+          "source_url": "https://www.ithome.com.tw/news/181407",
+          "tags": [
+            "Anthropic",
+            "Arm",
+            "硬體標準"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Anthropic推出Sign in with Claude，開放帳號登入第三方應用程式",
+          "core_summary": "Anthropic推出測試版登入功能，允許開發者在第三方應用與外掛中加入Claude帳號登入選項，首批支援22款外掛程式。",
+          "expert_insight": "從媒體設計與開發者生態視角分析，此舉打破了封閉的AI對話邊界，透過帳號互通讓AI代理能無縫串接外部生產力工具。",
+          "source_url": "https://www.ithome.com.tw/news/181426",
+          "tags": [
+            "Claude",
+            "第三方整合",
+            "開發者工具"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "Adobe在Photoshop及Lightroom率先推出一鍵停用生成式AI功能",
+          "core_summary": "Adobe宣布在Creative Cloud應用中新增一鍵停用所有生成式AI功能的選項，率先支援Photoshop與Lightroom，明年將擴及其他影音創作軟體。",
+          "expert_insight": "從媒體設計專業視角來看，這項功能回應了專業創作者對著作權與純手工創作自主權的需求，提供更具彈性的工作流程掌控力。",
+          "source_url": "https://www.ithome.com.tw/news/181415",
+          "tags": [
+            "Adobe",
+            "生成式AI",
+            "創作者工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google Vids限時開放免費用戶生成最多25支AI影片",
+          "core_summary": "Google宣佈AI影片創作工具Google Vids自即日起至2027年1月31日止，開放免費及Workspace用戶生成最多25支AI影片。",
+          "expert_insight": "從教育科技與多媒體設計視角而言，低門檻的AI影片生成工具將大幅加速數位教材與行銷短片的製作效率，普及影音內容創作。",
+          "source_url": "https://www.ithome.com.tw/news/181414",
+          "tags": [
+            "Google Vids",
+            "AI影片",
+            "影音創作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Google Notebook推出沉浸式語音總覽，打造高度客製化學習體驗",
+          "core_summary": "Google在Gemini Notebook中推出沈浸式語音總覽功能，允許使用者透過自定義音樂、音效與語音，將複雜文件轉化為生動的對話音檔。",
+          "expert_insight": "從教育科技視角切入，這類功能透過多感官融合與情境化語音，能顯著提升遠距學習者的專注力與資訊吸收效率。",
+          "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+          "tags": [
+            "教育科技",
+            "語音學習",
+            "Gemini Notebook"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "玉山金控董事長黃男州強調「AI就是IT」，打造企業級AI基礎架構",
+          "core_summary": "玉山金控董事長黃男州指出AI與資訊系統已密不可分，集團正積極融合IT與AI部門，為旗下業務打造高度整合的企業級基礎架構。",
+          "expert_insight": "從金融市場與教育培訓視角來看，金融業的AI轉型已從單點專案走向組織級別的深層改造，內部人才的AI素養與IT架構融合將是成敗關鍵。",
+          "source_url": "https://www.ithome.com.tw/news/181404",
+          "tags": [
+            "金融AI",
+            "玉山金控",
+            "數位轉型"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "IBM預估量子業務10年內年營收潛力達300億美元，擴大PQC防護布局",
+          "core_summary": "IBM公布量子運算戰略，預期2030年量子業務規模近50億美元，10年內潛力達300億美元，並將後量子密碼學（PQC）整合至各大企業基礎設施。",
+          "expert_insight": "從金融市場與底層架構視角來看，量子運算與PQC的商業化進程正在加速，企業資安防禦必須提前布局以應對未來的密碼學危機。",
+          "source_url": "https://www.ithome.com.tw/news/181424",
+          "tags": [
+            "IBM",
+            "量子運算",
+            "後量子密碼學"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google推出專為資安打造的前沿模型Gemini Titanium",
+          "core_summary": "Google發表首款專攻資安的前沿AI模型Gemini Titanium，具備漏洞探索、滲透測試與惡意程式逆向工程等能力，初期僅限授權合作夥伴使用。",
+          "expert_insight": "從底層架構與資安防禦視角來看，防守方正利用前沿AI模型進行自動化紅藍隊測試，這將大幅改變企業資安防護的攻防動態。",
+          "source_url": "https://www.ithome.com.tw/news/181406",
+          "tags": [
+            "Google",
+            "Gemini Titanium",
+            "資安防禦"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "Google因未經同意為兒童啟用Gemini，將支付10億美元與FTC達成和解",
+          "core_summary": "美國聯邦交易委員會（FTC）宣佈，Google同意支付創紀錄的10億美元，以和解未經家長同意為13歲以下兒童啟用Gemini聊天機器人的指控。",
+          "expert_insight": "從教育科技與法律倫理視角來看，這項指標性裁決為校園與兒童AI產品的隱私合規畫下嚴格紅線，未來教育科技產品的資料治理將面臨更嚴格檢視。",
+          "source_url": "https://www.ithome.com.tw/news/181409",
+          "tags": [
+            "FTC",
+            "兒童隱私",
+            "Google",
+            "法律合規"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "美國4州聯手控告美中AI巨擘，要求建立獨立安全監督機制",
+          "core_summary": "美國4州檢察長聯手控告9家美中主要AI業者，要求建立具法律約束力的獨立安全監督機制，並要求部分業者暫停訓練及發布高風險AI模型。",
+          "expert_insight": "從法律倫理與金融市場視角分析，地方政府對前沿AI模型的司法介入正在升溫，法規不確定性可能成為未來AI巨頭資本佈局的新變數。",
+          "source_url": "https://www.ithome.com.tw/news/181421",
+          "tags": [
+            "AI監管",
+            "法律訴訟",
+            "資訊安全"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
