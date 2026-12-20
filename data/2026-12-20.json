@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:50:25+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+1.57%",
+    "GOOGL": "+0.92%",
+    "AAPL": "+2.75%",
+    "MSFT": "+2.95%",
+    "NVDA": "+2.50%",
+    "META": "+1.23%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "開發者與大廠生態衝突升溫，開源社群掀起反對Claude浪潮",
+          "core_summary": "近期社群出現大量反對特定模型與API定價的聲浪，甚至衍生出「MIT + NO CLAUDE License」等授權條款，引發開發者對特定平台依賴與成本結構的強烈反彈。",
+          "expert_insight": "從金融市場與商業策略來看，開發者對高昂API成本與過度限制的的反撲，將加速開源模型與替代方案的崛起，重塑AI基礎建設的投資邏輯與市場佔有率。",
+          "source_url": "https://dumpclaude.com/",
+          "tags": [
+            "AI生態",
+            "API成本",
+            "開源授權"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "LinkedIn被指控利用欺騙手法推銷付費訂閱",
+          "core_summary": "社群傳出LinkedIn涉嫌以誤導或欺詐手段推銷其進階訂閱服務，引發大量用戶不滿與討論。",
+          "expert_insight": "在數位媒體與平台經濟高度競爭下，大廠為了衝刺AI與訂閱營收而使出激進變現手段，恐將加速用戶信任危機，並促使監管機構更嚴格審視平台的商業行為。",
+          "source_url": "https://news.ycombinator.com/item?id=50968901",
+          "tags": [
+            "數位媒體",
+            "平台經濟",
+            "商業倫理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "Google推出開源工具，顯著降低AI編碼代理的Token開銷",
+          "core_summary": "Google發布了一款基於Spanner代碼圖譜的開源工具，能有效減少AI編碼代理在運行時的Token消耗，大幅降低開發成本。",
+          "expert_insight": "對於開發者工具與企業導入AI而言，降低Token消耗等於直接砍掉營運成本障礙，這將加速AI編碼代理在軟體工程團隊中的普及與落地。",
+          "source_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "tags": [
+            "AI代理",
+            "開發工具",
+            "Token優化"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Vibe-Trading：打造屬於你的個人化量化交易AI代理",
+          "core_summary": "GitHub熱門專案 Vibe-Trading 推出個人化交易代理工具，讓使用者透過自然語言與代理互動來執行金融市場分析與交易策略。",
+          "expert_insight": "結合金融市場與AI代理技術，這類工具正在降低量化交易的技術門檻，但也對個人的風險控管與演算法合規性提出新的挑戰。",
+          "source_url": "https://github.com/HKUDS/Vibe-Trading",
+          "tags": [
+            "金融科技",
+            "AI代理",
+            "量化交易"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "Cinetic：透過程式碼與代理指令自動生成電影級宣傳片",
+          "core_summary": "GitHub新興專案 Cinetic 支援由編碼代理直接指導，從程式碼中生成具有電影質感的發表影片與動態設計。",
+          "expert_insight": "從媒體設計角度來看，這類工具正在模糊程式開發與動態視覺設計的界線，讓設計師能透過自然語言或代理高效產出高品質的動態影像。",
+          "source_url": "https://github.com/Leonxlnx/cinetic",
+          "tags": [
+            "動態設計",
+            "生成式影片",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "MCP for Blender：讓任意大型語言模型直接掌控3D創作",
+          "core_summary": "社群開發的開源外掛讓使用者能透過你選擇的LLM與Model Context Protocol，直接在Blender中透過自然語言控制3D建模與動畫製作。",
+          "expert_insight": "對於3D與多媒體設計教育而言，這大幅降低了複雜繪圖軟體的操作門檻，未來創作教學將更聚焦於創意構思而非繁瑣的指令操作。",
+          "source_url": "https://github.com/ahujasid/mcp-for-blender",
+          "tags": [
+            "3D建模",
+            "媒體設計",
+            "MCP"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "NeoRead：專為學術論文與書籍打造的在地優先AI閱讀器",
+          "core_summary": "GitHub熱門開源專案 NeoRead 是一套支援EPUB與PDF的在地優先閱讀器，具備版面感知翻譯、本地OCR、註解與源頭錨定的AI閱讀輔助功能。",
+          "expert_insight": "在教育科技領域，這類強調隱私（本地優先）且具備源頭可追溯的AI閱讀工具，能有效解決學生與研究人員在文獻檢閱時的幻覺與資安疑慮。",
+          "source_url": "https://github.com/cynicalight/NeoRead",
+          "tags": [
+            "教育科技",
+            "AI閱讀",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "從零開始學習AI工程學：全方位開源學習指南",
+          "core_summary": "精選開源專案教導開發者如何從零開始學習AI工程，動手打造並部署AI應用程式。",
+          "expert_insight": "面對急速擴張的AI教育市場，此類實作導向的開源教材提供了一條低成本、高效率的技能轉型路徑，對推動教育科技普及具備高度價值。",
+          "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "tags": [
+            "教育科技",
+            "AI工程",
+            "開源學習"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "PhysicsNeMo：NVIDIA開源頂尖物理AI模型開發框架",
+          "core_summary": "NVIDIA釋出 PhysicsNeMo 開源框架，專門用於研究、實作、訓練與部署最先進的物理AI（Physics-AI）模型。",
+          "expert_insight": "在底層架構與科學計算領域，將物理定律與神經網路結合的AI框架，正加速工業模擬、氣象預測與自動化系統的效能突破。",
+          "source_url": "https://github.com/NVIDIA/physicsnemo",
+          "tags": [
+            "底層架構",
+            "物理AI",
+            "開源框架"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Heretic：實現無需訓練的模型修改與內容審查調整",
+          "core_summary": "Heretic 提供了一種無需重新訓練即可修改語言模型的方法，能用來移除審查、抑制冗言及減少魁儡效應。",
+          "expert_insight": "這項技術反映出開源社群對模型控制權的爭奪，繞過高成本訓練直接干預模型行為，將對AI安全與基礎架構帶來全新思維。",
+          "source_url": "https://github.com/p-e-w/heretic",
+          "tags": [
+            "開源模型",
+            "模型微調",
+            "AI安全"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "車牌辨識攝影機涉嫌違反賓州反監控法律",
+          "core_summary": "法律與媒體報導指出，地方上廣泛使用的車牌辨識自動化攝影機，可能違反了當地針對隱私與監控的相關法律規範。",
+          "expert_insight": "隨著AI視覺與監控技術普及，法律倫理與公共安全的衝突日益白熱化，這類訴訟與法規爭議將成為未來智慧城市發展的重要風向球。",
+          "source_url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+          "tags": [
+            "法律倫理",
+            "隱私權",
+            "AI監控"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開發者抗議特定AI模型拒絕處理生物相關程式碼",
+          "core_summary": "Hacker News熱議指出，某些先進模型在安全政策過度敏感下，拒絕協助任何與生物學相鄰的程式碼編寫，引發開發者廣泛不滿。",
+          "expert_insight": "在法律與倫理的拿捏上，AI模型的「過度防禦」正在損及合法科學研究與教育應用的便利性，如何在安全與開放之間取得平衡是當前重大課題。",
+          "source_url": "https://news.ycombinator.com/item?id=50968353",
+          "tags": [
+            "法律倫理",
+            "AI安全",
+            "科學研究"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [
+      "RSS (全部)"
+    ],
+    "notes": "今日異常來源: RSS (全部)"
+  }
+}
