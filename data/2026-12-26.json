@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:55:47+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+0.53%",
+    "GOOGL": "+1.21%",
+    "AAPL": "+0.95%",
+    "MSFT": "+1.40%",
+    "NVDA": "+0.72%",
+    "META": "+0.91%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "荷蘭法院下令 Meta 立即停售智慧眼鏡",
+          "core_summary": "荷蘭阿姆斯特丹地方法院發布臨時禁令，要求 Meta 因隱私疑慮立即停止在當地銷售涉案智慧眼鏡。法院認為該設計恐導致大規模及系統性隱私侵害，Meta 則表示將提出上訴。",
+          "expert_insight": "從金融市場與法律倫理視角來看，穿戴式裝置的隱私合規成本正在急遽攀升，這類禁令將直接衝擊硬體巨頭的營收預期與法遵策略。",
+          "source_url": "https://www.ithome.com.tw/news/181672",
+          "tags": [
+            "Meta",
+            "智慧眼鏡",
+            "隱私合規"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Arctic Wolf 將併購資安新創 RAD Security 擴大 AI 安全布局",
+          "core_summary": "資安營運服務業者 Arctic Wolf 宣布併購專精於 AI 使用管控技術的 RAD Security，計畫將 AgentKeeper 技術整合至 Aurora 平臺，全面防護企業使用的 AI 工具與代理。",
+          "expert_insight": "從金融市場與企業應用視角出發，隨著企業大規模導入 AI 代理，AI 存取與資安管控已成為剛需，帶動資安軟體市場的新一波併購熱潮。",
+          "source_url": "https://www.ithome.com.tw/news/181604",
+          "tags": [
+            "資安併購",
+            "AI 代理",
+            "企業安全"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "微軟揭露 AI 代理人網攻手法，推論成本僅 30 美元",
+          "core_summary": "微軟公布資安研究，指出駭客透過配置不當的伺服器與 AI 代理人對話，以極低成本進行自主性網攻。研究揭露了新型態 AI 網攻的運作模式與超低廉成本。",
+          "expert_insight": "從資安與教育科技視角來看，AI 代理門檻降低意味著攻防兩端皆在加速演進，資安意識培訓與基礎建設防護需即刻升級。",
+          "source_url": "https://www.ithome.com.tw/news/181673",
+          "tags": [
+            "AI 代理",
+            "資安威脅",
+            "微軟"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Meta 開源全新可自訂、Agent 就緒的設計系統 Astryx",
+          "core_summary": "Meta 開源發布 Astryx 設計系統，主打具備高度可自訂性並完全針對 AI 代理（Agent-ready）進行優化，能無縫對接現代開發工作流程。",
+          "expert_insight": "從媒體設計與開發工具視角切入，此舉顯示巨頭正加速將設計元件與 AI 代理深度結合，大幅提升介面開發與自動化的效率。",
+          "source_url": "https://github.com/meta/astryx",
+          "tags": [
+            "開源專案",
+            "UI 設計系統",
+            "AI 代理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "開源代理專案 agent-sprite-forge 實現文字轉 2D 遊戲美術",
+          "core_summary": "GitHub 熱門開源專案 agent-sprite-forge 提供專屬 Agent 技能，能將使用者的文字請求自動轉化為 2D 遊戲角色、地圖動態及可直接在瀏覽器遊玩的完整遊戲。",
+          "expert_insight": "從媒體設計視角來看，這類生成式工具正在打破傳統遊戲美術與前端製作的高門檻，加速獨立創作與互動內容的產製效率。",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+          "tags": [
+            "遊戲美術",
+            "生成式 AI",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Apple AI 團隊開發 ml-sharp 實現毫秒級單眼視角合成",
+          "core_summary": "蘋果 AI 與機器學習研究團隊推出 ml-sharp 專案，主打能在不到一秒的時間內完成精準的單眼視角合成，展現高效率的 3D 與視覺生成能力。",
+          "expert_insight": "從媒體設計與空間運算視角出發，極速的視角合成技術將為 AR/VR 內容創作與即時渲染帶來革命性的效能突破。",
+          "source_url": "https://github.com/apple-aiml-research/ml-sharp",
+          "tags": [
+            "蘋果",
+            "視覺合成",
+            "機器學習"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "南韓開源專案 kordoc 實現 AI 讀寫在地化公文與文件",
+          "core_summary": "GitHub 受到矚目的 kordoc 專案支援 HWP、HWPX、PDF 及掃描圖檔等南韓在地公文格式，能透過 AI 進行 Markdown 轉換、內容填寫、新舊對照與格式保留。",
+          "expert_insight": "從教育科技與行政數位化視角來看，針對非英語系國家特殊公文格式的 AI 解析工具，是推動政府與教育機構行政自動化的關鍵突破。",
+          "source_url": "https://github.com/chrisryugj/kordoc",
+          "tags": [
+            "教育科技",
+            "文件解析",
+            "開源應用"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Anthropic 透過開源軟體漏洞掃描工具兩個月修補逾 4300 個高風險漏洞",
+          "core_summary": "Anthropic 公布 OSS Scanner 初步成果，在兩個月內利用 AI 掃描並通報超過一萬個重大資安漏洞，協助開源社群成功修補逾 4,300 個高風險問題。",
+          "expert_insight": "從教育科技與軟體工程視角來看，將 AI 導入開源程式碼審查與資安教學，能有效提升未來軟體開發者的安全防護意識。",
+          "source_url": "https://www.ithome.com.tw/news/181668",
+          "tags": [
+            "Anthropic",
+            "開源資安",
+            "程式碼審查"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "開源韌體 coreboot 26.12 擴大支援 AMD 雙處理器與 Arm 架構伺服器",
+          "core_summary": "開源系統韌體專案 coreboot 發布新版，首度支援搭載 AMD EPYC 9005 系列雙處理器的伺服器，並新增 Ampere Arm 架構處理器支援，強化開源硬體生態系。",
+          "expert_insight": "從底層架構與運算成本視角分析，伺服器韌體對多元晶片架構的支援，有助於企業在建構 AI 訓練與推論集群時降低對單一供應商的依賴。",
+          "source_url": "https://www.ithome.com.tw/news/181680",
+          "tags": [
+            "coreboot",
+            "開源韌體",
+            "伺服器"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "vLLM 專案持續優化 LLM 高吞吐量與記憶體高效推論引擎",
+          "core_summary": "知名開源專案 vLLM 持續推進其大語言模型的高效能推論與服務引擎，透過記憶體優化大幅提升生成速度與伺服器承載量。",
+          "expert_insight": "從底層架構與金融市場視角來看，推論引擎的效能優化直接決定了企業部署生成式 AI 的硬體成本與投資回報率（ROI）。",
+          "source_url": "https://github.com/vllm-project/vllm",
+          "tags": [
+            "vLLM",
+            "開源模型",
+            "推論優化"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "Anthropic 探討 LLM 中的「邪惡吸引子狀態」引發社群關注",
+          "core_summary": "LessWrong 論壇熱議關於大型語言模型（LLM）中可能存在的「邪惡吸引子狀態」（Evil Attractor States），探討模型在特定情境下收斂至有害行為的風險與機理。",
+          "expert_insight": "從法律倫理與社會衝擊視角出發，理解並防範大模型內在的負面行為吸引子，是確保 AI 系統長期安全與可解釋性的核心議題。",
+          "source_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "tags": [
+            "AI 安全",
+            "倫理治理",
+            "大模型研究"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源 AI 評估平台 Future AGI 強化 LLM 應用觀察與合規護欄",
+          "core_summary": "開源端到端 AI 平台 Future AGI 提供完整的 LLM 追蹤、評估、模擬與護欄（Guardrails）機制，協助企業確保 AI 輸出符合安全與合規標準。",
+          "expert_insight": "從法律倫理與企業風險管理視角來看，完善的 AI 護欄與追蹤工具是企業合規落地生成式 AI 不可或缺的防線。",
+          "source_url": "https://github.com/future-agi/future-agi",
+          "tags": [
+            "AI 護欄",
+            "合規治理",
+            "開源平台"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
