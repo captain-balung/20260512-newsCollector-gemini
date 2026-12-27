@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:47:30+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+0.53%",
+    "GOOGL": "+1.21%",
+    "AAPL": "+0.95%",
+    "MSFT": "+1.40%",
+    "NVDA": "+0.72%",
+    "META": "+0.91%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "開源韌體 coreboot 26.12 支援高階伺服器硬體",
+          "core_summary": "開源韌體專案 coreboot 發布 26.12 版，新增對 AMD EPYC 9005 系列伺服器與 Ampere Arm 處理器的支援，強化開源硬體生態系的啟動韌體能力。",
+          "expert_insight": "從金融市場與基礎建設視角來看，伺服器硬體多樣化與開源韌體支援有助於降低企業級 AI 數據中心的基建成本與供應商鎖定風險。",
+          "source_url": "https://www.ithome.com.tw/news/181680",
+          "tags": [
+            "開源韌體",
+            "伺服器",
+            "硬體創新"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "邊緣 AI 迎來筆電級開源模型浪潮",
+          "core_summary": "最新產業數據顯示，具備前沿能力的開源模型在大約 11 個月內便成功縮小並移植至筆電級規模，推動本地端 AI 的普及。",
+          "expert_insight": "教育科技與開發者應用將因筆電級開源模型而大幅降低門檻，學校與個人無需依賴昂貴雲端算力即可部署專屬 AI 工具。",
+          "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "tags": [
+            "邊緣AI",
+            "開源模型",
+            "市場脈動"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "LodyAI/Lody：跨平台的 AI 程式碼代理工作區",
+          "core_summary": "Lody 提供桌面與行動端的開源工作區，支援 Claude Code 與 Codex 等多種代理，具備平行 Git 工作樹與團隊工作階段共享功能。",
+          "expert_insight": "對於媒體設計與工程團隊而言，這種支援本地端同步與協作的代理工具能顯著提升跨域開發效率。",
+          "source_url": "https://github.com/LodyAI/Lody",
+          "tags": [
+            "AI代理",
+            "開發工具",
+            "開源專案"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "OmniRoute：整合多模型與免費 Token 的智慧路由",
+          "core_summary": "整合數百家提供商與免費模型的 OpenAI 相容端點，提供智慧路由、快取與 token 壓縮，全面相容主流 AI 編碼工具。",
+          "expert_insight": "從金融市場角度切入，此類 API 聚合與智慧路由工具能幫企業和開發者在多變的模型定價中精準控管成本。",
+          "source_url": "https://github.com/cheaper-inference/OmniRoute",
+          "tags": [
+            "API路由",
+            "成本優化",
+            "開發工具"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "YouTube Agent Skill：全自動化頻道經營助手",
+          "core_summary": "一套基於 Claude 的技能工具組，能自動化處理 YouTube 腳本評分、標題縮圖搭配、剪輯決策清單及短影音裁切等工作。",
+          "expert_insight": "媒體設計從業者可藉由這類自動化代理，將大量重複的影音內容剪輯與數據分析工作交由 AI，專注於創意核心。",
+          "source_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "tags": [
+            "生成式多媒體",
+            "影音創作",
+            "AI代理"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Agent Sprite Forge：將指令轉化為 2D 遊戲美術與網頁遊戲",
+          "core_summary": "透過專屬的 AI 代理技能，使用者只需輸入文字請求即可生成 2D 遊戲角色、動作、地圖，甚至直接在瀏覽器中運行完整遊戲。",
+          "expert_insight": "這項工具對教育科技與互動設計是一大突破，能讓非美術背景的創作者快速產出教學互動素材與遊戲化原型。",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+          "tags": [
+            "遊戲美術",
+            "生成式設計",
+            "AI創作"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "kordoc：專為韓系公文書與複雜文件設計的 AI 轉譯工具",
+          "core_summary": "支援 HWP、HWPX、PDF 及掃描圖片與 Markdown 雙向轉換，並具備文件格式保留與 MCP 伺服器支援，方便 AI 深度讀寫。",
+          "expert_insight": "在教育科技與行政數位化場景中，高效處理在地化繁雜官方文件格式是降低行政負擔、推動智慧校園的關鍵。",
+          "source_url": "https://github.com/chrisryugj/kordoc",
+          "tags": [
+            "文件處理",
+            "教育科技",
+            "Markdown"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google Colab MCP 伺服器：打造流暢的雲端筆記本互動體驗",
+          "core_summary": "推出專門與 Google Colab 互動的 MCP 伺服器，讓代理與開發環境能直接串聯雲端運算資源。",
+          "expert_insight": "極大化了教育科技在程式教學上的便利性，學生與教師可以透過自然語言代理直接在 Colab 內進行實驗與除錯。",
+          "source_url": "https://github.com/googlecolab/colab-mcp",
+          "tags": [
+            "GoogleColab",
+            "教育科技",
+            "MCP"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "MLflow：面向代理與大模型的開源 AI 工程平台",
+          "core_summary": "提供團隊進行 LLM 與 AI 代理應用程式的除錯、評估、監控與最佳化，兼顧成本控制與存取管理。",
+          "expert_insight": "基礎架構層面的監控與評估工具是企業落地生成式 AI 的財務安全網，能有效防止模型幻覺帶來的商業風險。",
+          "source_url": "https://github.com/mlflow/mlflow",
+          "tags": [
+            "開源平台",
+            "LLM維運",
+            "基礎架構"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Microsoft GraphRAG：模組化圖譜檢索增強生成系統",
+          "core_summary": "微軟開源的基於圖譜之 RAG 系統，透過結構化知識圖譜強化大型語言模型的檢索與上下文理解能力。",
+          "expert_insight": "此開源架構大幅提升了複雜知識庫的問答準確率，對企業知識管理與高階教育研究助手具有高度應用價值。",
+          "source_url": "https://github.com/microsoft/graphrag",
+          "tags": [
+            "GraphRAG",
+            "微軟開源",
+            "知識圖譜"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "美國新法案提議下載特定 AI 模型需進行身份驗證",
+          "core_summary": "美國國會研擬中的新法案要求，使用者在下載特定高風險或前沿 AI 模型時必須通過身份驗證，引發業界對開源與隱私的討論。",
+          "expert_insight": "從法律倫理與金融合規視角來看，這類法案若通過將對開源 AI 生態與開發者自由造成實質衝擊，並重塑全球 AI 治理格局。",
+          "source_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "tags": [
+            "AI法案",
+            "身份驗證",
+            "資訊安全",
+            "priority_high"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "Inspect AI：英國政府推出的 LLM 評估框架",
+          "core_summary": "由英國政府安全與創新機構（BEIS）主導的開源評估框架，專門用於檢測與評估大型語言模型的安全與效能表現。",
+          "expert_insight": "政府主導的評估標準出爐，顯示全球對於 AI 安全治理已從民間自律轉向制度化合規，將影響後續企業採購與部署的法規遵循。",
+          "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "tags": [
+            "模型評估",
+            "政府動態",
+            "AI安全",
+            "priority_high"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
