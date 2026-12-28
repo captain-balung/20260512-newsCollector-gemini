@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:39:14+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "+0.53%",
+    "GOOGL": "+1.21%",
+    "AAPL": "+0.95%",
+    "MSFT": "+1.40%",
+    "NVDA": "+0.72%",
+    "META": "+0.91%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
+          "core_summary": "SK海力士宣佈完成第4代高頻寬記憶體強化版HBM4E開發，並提前啟動8層堆疊、32GB容量的量產，資料傳輸速率超過16Gbps，能源效率大幅提升。\n這項突破將進一步鞏固其在AI硬體加速器市場的供應鏈地位。",
+          "expert_insight": "從金融市場與硬體基礎建設來看，HBM4E的提前量產反映出AI運算軍備競賽持續白熱化，高階記憶體晶片將繼續成為支撐大型模型訓練與推論成本下降的關鍵變數。",
+          "source_url": "https://www.ithome.com.tw/news/181691",
+          "tags": [
+            "SK海力士",
+            "HBM4E",
+            "硬體供應鏈"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Nvidia晶片消耗全球6-9% EUV產能，AI基礎設施成長驚人",
+          "core_summary": "最新產業數據顯示，Nvidia的AI晶片生產已消耗全球極紫外光（EUV）微影設備產能的6%至9%，相較於2023年的1%出現跳躍式成長。\n這突顯出先進製程晶片對AI算力擴張的極高依賴。",
+          "expert_insight": "從金融市場角度分析，半導體產能的高度集中意味著AI基礎建設的資本支出（CapEx）仍具強勁動能，但也伴隨著極高的供應鏈集中與地緣政治風險。",
+          "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "tags": [
+            "Nvidia",
+            "EUV產能",
+            "半導體"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "開源工作區Lody登場，支援Claude Code與桌面行動端協作",
+          "core_summary": "開源專案Lody推出針對Claude Code、Codex等程式碼代理（Coding Agents）的開源工作區，支援平行Git工作樹與本機優先同步功能，滿足開發者在桌面與行動端的協作需求。",
+          "expert_insight": "從軟體工程與開發者工具視角來看，此類開源代理工作區的興起，正加速AI從「單兵作戰的聊天輔助」轉向「團隊協同的自動化工作流」。",
+          "source_url": "https://github.com/LodyAI/Lody",
+          "tags": [
+            "AI代理",
+            "開源工具",
+            "軟體工程"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "OmniRoute整合541家供應商，提供OpenAI相容的智慧路由端點",
+          "core_summary": "開源專案OmniRoute透過單一OpenAI相容端點，串接高達541家模型供應商與311個免費模型，提供智慧路由、動態備援與語系壓縮功能，全面支援主流AI編程工具。",
+          "expert_insight": "從教育科技與開發成本視角切入，這類智慧路由工具能大幅降低中小團隊與教育機構導入多模型架構的成本與技術門檻。",
+          "source_url": "https://github.com/cheaper-inference/OmniRoute",
+          "tags": [
+            "LLM路由",
+            "開源專案",
+            "API整合"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "開源AI影片編輯器HyperFrames亮相，支援Claude Code重構視訊",
+          "core_summary": "HeyGen團隊開源推出AI影片編輯器HyperFrames，結合Claude Code與專屬Studio應用程式，讓使用者透過自然語言指令編寫HTML、編輯畫面並直接渲染輸出MP4影片。",
+          "expert_insight": "從媒體設計角度出發，這種將程式碼代理與生成式多媒體結合的工具，正在模糊「工程開發」與「影音創作」的界線，賦能創作者打造高度客製化的動態內容。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "AI影片編輯",
+            "多媒體創作",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "VideoLAN重寫AV1解碼器排程，多執行緒解碼速度大增4成",
+          "core_summary": "開源AV1影片解碼器dav1d 1.6.0重新設計排程機制，解決多執行緒過多反致拖慢效能的問題，在64執行緒下解碼速度提升4成，並有效降低尖峰記憶體用量。",
+          "expert_insight": "對於依賴高畫質串流與多媒體教學的教育科技平台來說，底層解碼效能的優化能顯著改善低頻寬地區或行動載具的使用者體驗。",
+          "source_url": "https://www.ithome.com.tw/news/181701",
+          "tags": [
+            "AV1解碼",
+            "視訊優化",
+            "開源軟體"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "日本年度代表字「gyurareru」反映AI時代的職場焦慮與轉職潮",
+          "core_summary": "日本2026年年度代表字選出象徵「被AI奪去工作」的「gyurareru」，凸顯生成式AI普及後，社會大眾對傳統工作價值及就業市場變動的深刻焦慮。",
+          "expert_insight": "從教育科技與人才培育視角來看，這項社會現象強烈呼應了教育體系必須從「知識傳授」轉向「AI協作與終身賦能」的迫切轉型需求。",
+          "source_url": "https://www.nippon.com/en/articles/-/58275",
+          "tags": [
+            "AI就業",
+            "教育轉型",
+            "社會影響"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Gartner調查指9成組織採用AI但僅4成建立治理架構，人才不足成主因",
+          "core_summary": "Gartner調查顯示高達92%組織已在業務中導入AI，但僅41%建立正式治理架構，專業人才匱乏成為企業推動安全應用的最大障礙。",
+          "expert_insight": "這突顯出教育科技與企業培訓市場的核心商機：如何為各級組織快速培養具備AI素養與治理能力的跨域人才，已是刻不容緩的課題。",
+          "source_url": "https://www.ithome.com.tw/news/181569",
+          "tags": [
+            "AI治理",
+            "企業培訓",
+            "人才短缺"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "中國Podcast平台聲湃限制Anthropic爬蟲，防堵內容遭無償抓取",
+          "core_summary": "面對Anthropic的Claude模型長期擷取平台內容進行預訓練，中國Podcast基礎架構業者聲湃宣佈限制Anthropic存取其網站音訊內容、API與MCP服務。",
+          "expert_insight": "從媒體設計與智財權視角來看，這起事件反映出內容創作者與AI巨頭在「資料抓取權」與「內容定價」上的博弈正延伸至聲音與多媒體領域。",
+          "source_url": "https://www.ithome.com.tw/news/181688",
+          "tags": [
+            "內容版權",
+            "AI爬蟲",
+            "Podcast"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "微軟開源GraphRAG系統，強化基於圖譜的檢索增強生成",
+          "core_summary": "微軟持續維護並推廣模組化的基於圖譜的RAG系統（GraphRAG），協助開發者將複雜的結構化與非結構化文檔轉換為LLM可高效讀取的格式，提升代理工作流的準確度。",
+          "expert_insight": "對需要處理大量複雜學術文獻與企業知識庫的教育科技與知識管理系統而言，圖譜檢索能有效解決傳統RAG的幻覺與上下文斷層問題。",
+          "source_url": "https://github.com/microsoft/graphrag",
+          "tags": [
+            "GraphRAG",
+            "微軟開源",
+            "知識圖譜"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "Google跟進Anthropic及OpenAI，禁止Gemini用於密碼學破解",
+          "core_summary": "Google更新生成式AI禁止使用政策，明文禁止利用Gemini削弱主流密碼學技術，並於最新模型中部署專門的密碼分析安全防護機制，成為又一家限制AI密碼破解用途的巨頭。",
+          "expert_insight": "從資安合規與法律倫理視角分析，各大AI實驗室對關鍵底層技術（如密碼分析）的自主管制，是防範AI軍事化或大規模網路犯罪的重要護欄。",
+          "source_url": "https://www.ithome.com.tw/news/181686",
+          "tags": [
+            "Google Gemini",
+            "AI安全",
+            "密碼學"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "AI攻擊框架ARTEX遭濫用冒充軍官，美多個政府與供應鏈成目標",
+          "core_summary": "資安報告指出，開源AI攻擊框架ARTEX已被駭客用於針對美國51個政府組織及國防供應鏈的攻擊，AI代理甚至冒充美軍上校成功竊取敏感資料。",
+          "expert_insight": "此事件凸顯AI代理在缺乏嚴格身分驗證與法律防線時的巨大社會破壞力，對於推動AI法規與供應鏈資安治理敲響了強烈的警鐘。",
+          "source_url": "https://www.ithome.com.tw/news/181703",
+          "tags": [
+            "AI資安",
+            "ARTEX",
+            "政府資安"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
