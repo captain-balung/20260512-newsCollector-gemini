@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:51:12+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "-0.32%",
+    "GOOGL": "-0.94%",
+    "AAPL": "-0.55%",
+    "MSFT": "-0.62%",
+    "NVDA": "Stable",
+    "META": "-1.06%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "新加坡首度起訴Megaspeed 涉嫌非法轉移總值逾1.6億美元輝達晶片伺服器",
+          "core_summary": "新加坡警方起訴當地雲端運算業者Megaspeed，指控其與Aperia International共謀，非法轉移576臺搭載Nvidia晶片、價值高達1.6184億美元的高階伺服器，凸顯全球AI晶片出口管制的執法力道持續升級。",
+          "expert_insight": "從金融市場與地緣政治視線來看，AI硬體供應鏈的合規審查已成為各國監管焦點，違規轉移高階算力資產將面臨嚴厲的法律與財務風險。",
+          "source_url": "https://www.ithome.com.tw/news/181755",
+          "tags": [
+            "AI晶片",
+            "出口管制",
+            "金融合規"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "美國國防部將長鑫儲存移出中國軍事企業名單 聯邦採購禁令維持至2027年",
+          "core_summary": "美國國防部將中國DRAM大廠長鑫儲存（CXMT）移出中國軍事企業名單，但保留日後重新列入權利；不過，聯邦政府針對含有該公司晶片的採購禁令維持不變，預計於2027年底生效。",
+          "expert_insight": "此舉反映出全球記憶體與AI晶片供應鏈在美中角力下呈現動態調整，對資本市場與半導體長約佈局帶來新的觀察變數。",
+          "source_url": "https://www.ithome.com.tw/news/181741",
+          "tags": [
+            "半導體",
+            "供應鏈",
+            "金融市場"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "ChatGPT推出Codex Cloud新功能 支援用戶在iPhone上直接開發與預覽App",
+          "core_summary": "OpenAI公布Codex Cloud新功能，讓付費版用戶無需透過Mac的Xcode，即可直接在iPhone上使用ChatGPT開發iOS App並進行預覽，大幅降低行動端應用的開發門檻。",
+          "expert_insight": "從教育科技與開發者視角來看，這項工具將編程教育與行動裝置實作緊密結合，使隨身協作與即時原型設計進入全新階段。",
+          "source_url": "https://www.ithome.com.tw/news/181760",
+          "tags": [
+            "OpenAI",
+            "流動開發",
+            "教育科技"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "HeyGen開源 AI 影片編輯器 HyperFrames 支援透過 Claude Code 與 Codex 協作剪輯",
+          "core_summary": "HeyGen開源全新AI影片編輯器HyperFrames，支援開發者透過Claude Code、Codex或專屬App進行影片自動化編修、HTML生成及MP4渲染。",
+          "expert_insight": "結合了媒體設計與AI代理的多模態工作流，讓影音內容創作者能透過自然語言指令高效產出專業影音素材。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "媒體設計",
+            "開源專案",
+            "影音生成"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "Meta開源設計系統 Astryx 打造具備AI代理原生支援的現代化介面",
+          "core_summary": "Meta釋出全新開源設計系統Astryx，強調具備高度可自定義性並原生支援AI代理，協助設計師與開發團隊無縫建立現代化數位產品介面。",
+          "expert_insight": "在媒體設計與UI/UX領域，這種「Agent-ready」的設計系統將大幅改變設計資產的管理與前端交付模式。",
+          "source_url": "https://github.com/meta/astryx",
+          "tags": [
+            "媒體設計",
+            "UI系統",
+            "開源專案"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Meta研究團隊開源 Stem Fission 創新音樂源分離模型 助攻音訊創作者",
+          "core_summary": "Meta Research開源全新音樂源分離模型「Stem Fission」，能精準將混音曲目的各個樂器與人聲進行高品質拆解，吸引音樂界高度關注。",
+          "expert_insight": "對媒體設計與音樂製作領域而言，這類高精度模型為聲音後製、取樣和混音工作流帶來革命性的效率提升。",
+          "source_url": "https://github.com/facebookresearch/stem-fission",
+          "tags": [
+            "生成式多媒體",
+            "音訊處理",
+            "開源模型"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "雲端學習平臺 Blackboard LMS 遭遇授權異常 全球服務中斷近40小時",
+          "core_summary": "雲端學習管理系統Blackboard LMS因單一登入（SSO）設定問題遭未經授權存取，業者預防性關閉全球服務約40小時，目前已陸續恢復運作。",
+          "expert_insight": "這起事件突顯數位教育基建對雲端身分驗證與資安防護的高度依賴，教育機構在推動全面數位化時必須嚴格評估系統韌性。",
+          "source_url": "https://www.ithome.com.tw/news/181733",
+          "tags": [
+            "教育科技",
+            "雲端服務",
+            "資訊安全"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源 AI 研究代理 Feynman 登場 協助研究人員自動化文獻追蹤與知識探索",
+          "core_summary": "開源AI研究代理專案「Feynman」正式亮相，專為學術研究與深度資料探勘打造，協助使用者自動化執行研究任務並萃取關鍵洞察。",
+          "expert_insight": "從教育科技角度來看，這類垂直領域的AI代理能顯著降低學術文獻整理的門檻，成為研究者強大的數位協作助手。",
+          "source_url": "https://github.com/Companion-Inc/feynman",
+          "tags": [
+            "教育科技",
+            "AI代理",
+            "開源專案"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "OpenSSH 10.7 釋出正式告別舊演算法 預設金鑰改用 ECDSA P-384 並加速導入後量子密碼",
+          "core_summary": "熱門遠端登入工具OpenSSH發布10.7版，金鑰產生工具ssh-keygen預設演算法由Ed25519改為ECDSA P-384，並優先採用混合式後量子簽章以因應未來資安挑戰。",
+          "expert_insight": "底層基礎架構的加密標準升級，對企業資安防護與雲端運算架構具有指標性影響，開發團隊需提早適應密碼學敏捷性。",
+          "source_url": "https://www.ithome.com.tw/news/181758",
+          "tags": [
+            "底層架構",
+            "資訊安全",
+            "開源工具"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google全面加速Android後量子密碼學轉型 從晶片安全開機拓展至應用程式簽署",
+          "core_summary": "Google積極推動Android生態系統的後量子密碼學（PQC）轉型，已在Pixel 11導入後量子安全開機機制，並攜手晶片商強化硬體層級防護。",
+          "expert_insight": "資安基礎架構正全面向後量子時代靠攏，硬體級別的防護升級有助於鞏固行動裝置在金融與企業應用中的信任根基。",
+          "source_url": "https://www.ithome.com.tw/news/181683",
+          "tags": [
+            "底層架構",
+            "行動安全",
+            "後量子加密"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "Anthropic Claude Desktop被爆暗藏裝置掃描模組 引發隱私爭議後緊急撤銷",
+          "core_summary": "開源開發者揭露Anthropic在Claude Desktop內建可遠端控制的加密模組，暗中蒐集使用者上百項系統資訊，引發強烈隱私爭議；Anthropic隨後證實為防範帳號濫用的測試並已緊急撤銷。",
+          "expert_insight": "這凸顯了AI應用在使用者隱私、數據透明度與倫理邊界上的敏感性，企業在落實資安防護時必須平衡用戶信任與合規尺度。",
+          "source_url": "https://www.ithome.com.tw/news/181737",
+          "tags": [
+            "法律倫理",
+            "隱私保護",
+            "AI治理"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "川普政府超級智慧工作小組發布備忘錄 要求聯邦機關運用現行法規管控AI風險",
+          "core_summary": "美國白宮超級智慧工作小組（SI Force）向聯邦機關首長發布備忘錄，要求各機構運用現行法律及監管權限處理AI風險，主張以既有消費者保護法規替代過度繁複的新法規，避免阻礙產業創新。",
+          "expert_insight": "此政策方向在金融市場與AI產業政策上釋放了重要訊號，強調在鼓勵技術創新的同時，仍需透過既有法規框架守住社會安全底線。",
+          "source_url": "https://www.ithome.com.tw/news/181759",
+          "tags": [
+            "AI治理",
+            "政策法規",
+            "社會衝擊"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
