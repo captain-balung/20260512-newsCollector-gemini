@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:33:03+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "-0.58%",
+    "GOOGL": "-1.59%",
+    "AAPL": "Stable",
+    "MSFT": "-0.41%",
+    "NVDA": "-1.23%",
+    "META": "-0.97%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "美國國會大動作推動強制性AI監管，五大科企執行長2月將赴眾院作證",
+          "core_summary": "美國眾議院能源暨商務委員會準主席宣布將於2月9日舉行AI聽證會，邀請OpenAI、Anthropic、Google、Meta及SpaceX執行長出席，民主黨已將制定具法律約束力的AI規範列為優先立法事項。",
+          "expert_insight": "從金融市場與合規視角來看，這標誌著AI產業正從「軟性自律」走向「硬性法規」，合規成本將直接影響科技巨頭的資本配置與產品上市時程。",
+          "source_url": "https://www.ithome.com.tw/news/181797",
+          "tags": [
+            "AI監管",
+            "美國國會",
+            "科技巨頭"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Cohere與Aleph Alpha宣佈合併，攜手拓展歐洲主權AI與企業市場",
+          "core_summary": "加拿大AI業者Cohere與德國Aleph Alpha正式宣佈完成合併並統一以Cohere品牌營運，結合企業AI平臺與歐洲公部門監管服務經驗，積極搶佔主權AI基礎設施商機。",
+          "expert_insight": "在金融與地緣政治雙重考量下，歐洲企業對資料主權的要求日益嚴苛，此合併案有助於其在高度受監管市場中建立獨特的競爭壁壘。",
+          "source_url": "https://www.ithome.com.tw/news/181671",
+          "tags": [
+            "Cohere",
+            "主權AI",
+            "企業併購"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "AI代理人立大功！自動發現glibc藏匿26年重大漏洞可獲最高權限",
+          "core_summary": "美國AI資安新創Wakefield揭露，旗下AI代理人成功找出Linux標準函式庫glibc中存在長達26年的安全漏洞，允許本機低權限使用者免密碼取得root最高權限。",
+          "expert_insight": "從開發與資安視角來看，這證明了AI代理在漏洞挖掘上的強大威力，未來企業必須利用AI來防範AI驅動的自動化攻擊浪潮。",
+          "source_url": "https://www.ithome.com.tw/news/181796",
+          "tags": [
+            "AI代理",
+            "資安漏洞",
+            "Linux"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "高效能開源模型Marlin-4B登場，以極速吞吐量超越多款主流大模型",
+          "core_summary": "GitHub熱門專案推出僅2.6GB大小的Marlin-4B開源模型，在保持極高運算速度（115T/s）的同時，效能表現超越Mistral 24B與Gemma 12B。",
+          "expert_insight": "對教育科技與邊緣運算開發者而言，輕量化且高效能的模型意味著能在硬體成本受限的環境中落地更複雜的AI代理應用。",
+          "source_url": "https://github.com/simeronAI/marlin",
+          "tags": [
+            "開源模型",
+            "輕量化AI",
+            "開發者工具"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "HeyGen開源AI影片編輯器HyperFrames，支援程式碼直接渲染影片",
+          "core_summary": "HeyGen推出開源AI影片編輯工具HyperFrames，允許開發者利用Claude Code或Codex編寫HTML並直接渲染為MP4，實現自動化影片創作與重製。",
+          "expert_insight": "這對媒體設計領域是一大突破，將影片後製工作從傳統的影音剪輯軟體拉升至程式化、自動化的生成新高度。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "AI影片編輯",
+            "開源工具",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "輕量級開源神經網路TTS工具Kanti TTS亮相，支援CPU即時語音合成",
+          "core_summary": "開源社群推出大小僅254KB的CPU專用神經網路語音合成（TTS）模型Kanti TTS，不需高階GPU即可提供高效率的語音生成服務。",
+          "expert_insight": "極低的花費與硬體門檻，讓教育科技與多媒體內容創作者能更輕鬆地將語音合成嵌入各類離線或輕量化設備中。",
+          "source_url": "https://kantiai.com/",
+          "tags": [
+            "語音合成",
+            "開源模型",
+            "TTS"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "開源AI小說寫作軟體Pagekin登場，支援本機運行與章節藍圖追蹤",
+          "core_summary": "專為長篇小說與網文創作者打造的開源AI寫作軟體Pagekin（前身為AI Novel Writer），提供章節藍圖、人物時間線與伏筆追蹤，並支援自備模型與本機端安全運作。",
+          "expert_insight": "從教育科技與創意寫作教學角度來看，這種結合結構化規劃與自主模型配置的工具，能有效輔導學生與創作者進行大型敘事結構的構思。",
+          "source_url": "https://github.com/EthanYoQ/Pagekin",
+          "tags": [
+            "AI寫作",
+            "教育科技",
+            "開源軟體"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Google持續推進教育與生成式AI應用，擴大年底前AI工具生態系更新",
+          "core_summary": "Google發表2026年底前的一系列重大AI更新與創新成果，涵蓋前沿模型與創意工具在各個領域的深化應用。",
+          "expert_insight": "這些持續迭代的基礎設施與多模態能力，正逐步重塑未來數位教室與遠距學習系統的互動體驗。",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "tags": [
+            "Google AI",
+            "教育應用",
+            "技術更新"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Google雲端測試環境驚傳遭駭，部分Gemini模型程式碼外洩",
+          "core_summary": "Google公告其雲端測試環境在聖誕假期遭到未經授權的入侵，導致Gemini 4 Hydrogen與Carbon等模型的部分版本程式碼遭到竊取。",
+          "expert_insight": "這突顯出頂尖AI研發企業在追求高速迭代的同時，其底層研發基礎設施與供應鏈安全性正面臨前所未有的嚴峻挑戰。",
+          "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "tags": [
+            "資安事件",
+            "Google Gemini",
+            "底層架構"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "AWS EC2推出依組織架構控管映像檔來源功能，簡化企業雲端安全管理",
+          "core_summary": "AWS針對Amazon EC2推出全新組織級映像檔（AMI）來源控管功能，企業可直接將整個組織或單位納入白名單，免去手動維護多個帳號的繁瑣流程。",
+          "expert_insight": "對於依賴大型雲端架構的企業與金融機構而言，這項更新大幅降低了雲端基礎設施的合規管理負擔與人為配置疏失風險。",
+          "source_url": "https://www.ithome.com.tw/news/181803",
+          "tags": [
+            "AWS",
+            "雲端架構",
+            "資安管理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "數發部緊急開放MyData個資外洩查詢服務，呼籲民眾上網確認",
+          "core_summary": "因應MyData系統服務量異常升高並疑似發生個資外洩，數位發展部迅速啟動應變措施，自30日上午起開放線上個人資料查詢網頁，供民眾確認自身權益是否受損。",
+          "expert_insight": "身為台灣政府的資安與數位治理動態，此事件凸顯公部門數位服務在面對資安威脅時的透明度與即時應變能力至關重要。",
+          "source_url": "https://www.ithome.com.tw/news/181792",
+          "tags": [
+            "數發部",
+            "個資外洩",
+            "台灣政府動態"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "Anthropic坦承行動版Claude涉及裝置掃描測試，承諾全面移除並刪除資料",
+          "core_summary": "Anthropic證實iOS及Android版Claude曾進行裝置掃描測試引發隱私爭議，目前已宣布全面停止測試，並將透過軟體更新移除相關程式碼及刪除已蒐集資料。",
+          "expert_insight": "從法律與社會倫理角度來看，AI應用的資料蒐集邊界與使用者隱私透明度，已成為大眾高度檢視的焦點，企業稍有不慎便會面臨極大的信任危機。",
+          "source_url": "https://www.ithome.com.tw/news/181798",
+          "tags": [
+            "Anthropic",
+            "資料隱私",
+            "AI倫理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
