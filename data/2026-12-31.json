@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:37:26+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "-0.75%",
+    "GOOGL": "-1.23%",
+    "AAPL": "-1.00%",
+    "MSFT": "Stable",
+    "NVDA": "-2.46%",
+    "META": "-2.34%"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，引發科技巨頭訓練數據爭議",
+          "core_summary": "紐約時報報導指出，SpaceX在過去一年多暗中利用Anthropic旗下Claude模型的輸出來訓練Grok，並多次規避封鎖直到遭抗議才中止。這突顯出頂尖AI模型訓練在數據取得上的競爭白熱化與版權灰色地帶。",
+          "expert_insight": "從金融市場與媒體設計視角來看，基礎模型蒸餾與智慧財產權侵權將成為企業估值與合規審查的核心風險，直接衝擊AI大廠的商業授權模式。",
+          "source_url": "https://www.ithome.com.tw/news/181825",
+          "tags": [
+            "模型蒸餾",
+            "AI版權",
+            "科技巨頭"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "美國國會將舉行AI聽證會，5大科技執行長2月赴眾院作證",
+          "core_summary": "美國眾議院能源暨商務委員會宣布將於2月9日舉行AI聽證會，邀請OpenAI、Anthropic、Google、Meta及SpaceX執行長作證，民主黨並將強制性AI監管列為新會期優先立法事項。",
+          "expert_insight": "金融市場應密切關注後續法規約束力，這將直接改變AI基礎建設的資本支出回報率與合規成本。",
+          "source_url": "https://www.ithome.com.tw/news/181797",
+          "tags": [
+            "AI監管",
+            "政策風向",
+            "科技巨頭"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "韓國金管會將分三階段實測金融AI代理，嚴格要求本人逐筆核准付款",
+          "core_summary": "韓國金管會公布2027年將透過監理沙盒實測金融AI代理，涵蓋帳戶轉帳與商業付款，並強制規定每一筆交易皆須經過本人逐筆確認，以兼顧創新與安全性。",
+          "expert_insight": "金融科技與教育培訓設計者必須理解，AI代理在金融場景的落地關鍵不在於全自動化，而在於「人類在環（Human-in-the-loop）」的授權與信任機制設計。",
+          "source_url": "https://www.ithome.com.tw/news/181824",
+          "tags": [
+            "金融AI",
+            "AI代理",
+            "監理沙盒"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "NVIDIA開源SkillSpector，為AI代理技能提供資安掃描防護",
+          "core_summary": "NVIDIA開源SkillSpector工具，專門用於掃描AI代理技能中的漏洞、惡意模式、提示詞注入及供應鏈風險，協助開發者在安裝前把關。",
+          "expert_insight": "隨著AI Agent滲透率大增，開發者工具的安全性已成防線，這對確保企業數位資產與媒體設計工作流的安全至關重要。",
+          "source_url": "https://github.com/NVIDIA/SkillSpector",
+          "tags": [
+            "AI資安",
+            "開發者工具",
+            "NVIDIA"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "HeyGen開源AI影片編輯器Hyperframes，支援多模組與程式碼協作",
+          "core_summary": "知名影音AI公司HeyGen開源Hyperframes影片編輯器，讓開發者與創作者能利用Claude Code或Codex等工具直接進行影片剪輯、HTML撰寫與MP4渲染。",
+          "expert_insight": "媒體設計工作者迎來重大變革，透過程式碼驅動影片剪輯與動態生成，將大幅縮短影音內容的生產週期，推動新型態的自動化內容工廠。",
+          "source_url": "https://github.com/heygen-com/hyperframes",
+          "tags": [
+            "AI影片編輯",
+            "開源工具",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源2D遊戲藝術生成專案Agent-Sprite-forge亮相，加速遊戲美術工作流",
+          "core_summary": "社群推出可將文字請求直接轉化為2D遊戲角色、地圖與美術資產的Agent技能工具，支援創作者快速建構可在瀏覽器中遊玩的遊戲。",
+          "expert_insight": "此類生成式多媒體工具改變了獨立遊戲開發與數位設計的成本結構，讓非美術背景的設計師也能透過AI代理實現快速原型製作。",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+          "tags": [
+            "生成式美術",
+            "遊戲開發",
+            "AI代理"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Node.js 27測試版新增FileReader介面，促進前後端程式碼共用",
+          "core_summary": "Node.js團隊釋出27版Alpha測試版，加入瀏覽器常用的FileReader檔案讀取介面，讓開發人員在伺服器端也能沿用前端程式碼進行檔案處理。",
+          "expert_insight": "對教育科技平台的開發團隊而言，前後端技術棧的收斂能大幅降低教材教具系統與線上互動實驗室的維護成本。",
+          "source_url": "https://www.ithome.com.tw/news/181837",
+          "tags": [
+            "Node.js",
+            "教育科技",
+            "前端開發"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "開源文件解析工具MinerU助力知識庫建置，支援複雜文檔轉換",
+          "core_summary": "開源專案MinerU可將PDF及Office等複雜文檔轉換為LLM就緒的Markdown與JSON格式，成為代理工作流的重要知識基礎設施。",
+          "expert_insight": "在教育科技與企業培訓中，如何將大量歷史教材數位化並餵給AI代理是最大痛點，此類工具能顯著提升知識圖譜與智慧導學系統的建構效率。",
+          "source_url": "https://github.com/opendatalab/MinerU",
+          "tags": [
+            "文件解析",
+            "知識庫",
+            "教育科技"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Unsloth持續擴大開源大模型支援，強化本地端訓練與微調效率",
+          "core_summary": "Unsloth平台持續更新，支援在本地端高效運行與訓練各大主流開源大模型與擴散模型，降低中小企業與研究者的算力門檻。",
+          "expert_insight": "底層架構的輕量化與開源模型的普及，正加速企業擺脫對單一雲端巨頭的依賴，對金融與教育產業的資料自主性提供強大支撐。",
+          "source_url": "https://github.com/unslothai/unsloth",
+          "tags": [
+            "開源模型",
+            "模型微調",
+            "底層架構"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "OmniRoute整合500多家供應商推出免費Token與智慧路由端點",
+          "core_summary": "開源專案OmniRoute提供與OpenAI相容的單一端點，結合智慧路由、快取與代幣壓縮，提供大量免費存取額度，支援多種主流AI編碼工具。",
+          "expert_insight": "這類基礎架構層的創新有助於降低開發者與企業調用多模型API的綜合成本，對於優化AI應用的財務支出模型具有實質幫助。",
+          "source_url": "https://github.com/cheaper-inference/OmniRoute",
+          "tags": [
+            "智慧路由",
+            "API優化",
+            "開源專案"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "行政院要求全面檢討MyData資安防護，數發部將主動寄發紙本通知",
+          "core_summary": "針對MyData重大資安事件，行政院長卓榮泰要求全面檢討系統安全性，數發部也將與內政部合作主動寄發紙本通知信給個資外洩當事人，並透露曾透過AI資安模型進行檢測的教訓。",
+          "expert_insight": "此為台灣政府重大資安與法規遵循事件，凸顯公務機關在導入AI檢測與個資保護上面臨的嚴峻社會信任考驗。",
+          "source_url": "https://www.ithome.com.tw/news/181838",
+          "tags": [
+            "台灣政府動態",
+            "個資保護",
+            "資安防護"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "美國政府首度點名受AI威脅密碼演算法，呼籲加速轉向後量子密碼學",
+          "core_summary": "美國政府發布聯合聲明，首度具體點名因超級智慧進展而面臨風險的4類密碼學技術，呼籲各界立即採取風險緩解並加速移轉至後量子密碼學（PQC）。",
+          "expert_insight": "從金融市場與長遠社會衝擊來看，密碼學的典範轉移將迫使全球金融機構與高科技企業提前編列龐大的資安升級預算。",
+          "source_url": "https://www.ithome.com.tw/news/181835",
+          "tags": [
+            "後量子密碼學",
+            "資安風險",
+            "美國政府"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
