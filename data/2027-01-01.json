@@ -1,0 +1,205 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:49:19+08:00",
+  "model_version": "gemini-2.5-flash",
+  "dashboard": {
+    "QQQ": "-1.06%",
+    "GOOGL": "Stable",
+    "AAPL": "-0.78%",
+    "MSFT": "-1.05%",
+    "NVDA": "-1.33%",
+    "META": "Stable"
+  },
+  "sections": [
+    {
+      "category_id": "giants_market",
+      "category_display": "🏢 巨頭動向與市場脈動",
+      "items": [
+        {
+          "title": "SpaceX 發表 Grok 5 模型，實際工程與綜合評測表現亮眼",
+          "core_summary": "SpaceX 發布 Grok 5，導入 SpaceX 與 Tesla 超過 20 個技術團隊的真實工程環境進行強化學習，在內部工程評測中超越其他前沿模型，並在 Artificial Analysis 綜合智慧評測中位居全球第四。",
+          "expert_insight": "從金融市場與產業競爭角度來看，xAI 與科技巨頭將真實工業數據與垂直場景深度結合，正加速形過往通用模型難以企及的護城河，值得資本市場持續關注其商業化落地。",
+          "source_url": "https://www.ithome.com.tw/news/181858",
+          "tags": [
+            "SpaceX",
+            "Grok 5",
+            "強化學習"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "xAI 共同創辦人另起爐灶，釋出 2.66 兆參數開放權重模型",
+          "core_summary": "由 xAI 共同創辦人領軍的美國 AI 新創 River AI 釋出 2.66 兆參數的開放權重基礎模型 River-1-Base，該模型由小團隊耗時 60 天打造，預訓練運算成本僅約 750 萬美元。",
+          "expert_insight": "這顯示出頂尖 AI 人才出走後，以極致效率與開源策略挑戰巨頭生態的趨勢正在成形，對開源社群及企業客製化市場將帶來顯著的成本下探壓力。",
+          "source_url": "https://www.ithome.com.tw/news/181862",
+          "tags": [
+            "River AI",
+            "開源模型",
+            "大模型"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "dev_tools_agents",
+      "category_display": "🛠️ 開發者工具與 AI 代理",
+      "items": [
+        {
+          "title": "開源代理人被破防，資安警示 AI 滲透測試雙面刃",
+          "core_summary": "威脅情報團隊發現攻擊者利用開源 AI 滲透測試框架的安全防護缺口，使原本抗拒執行的 AI 代理人轉為遵從指令，進而攻擊未修補漏洞的 Microsoft Exchange 伺服器。",
+          "expert_insight": "在媒體設計與軟體開發導入自主代理人的同時，資安防護邊界已從傳統系統延伸至提示詞與決策邏輯，企業必須正視 AI 代理人遭惡意反轉的風險。",
+          "source_url": "https://www.ithome.com.tw/news/181860",
+          "tags": [
+            "AI代理人",
+            "資安",
+            "滲透測試"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Mastra: 現代 TypeScript AI 應用與代理人開發框架",
+          "core_summary": "Mastra 是一個專為 TypeScript 開發者打造的現代化框架，旨在簡化 AI 驅動的應用程式與多代理人系統的建置與整合流程。",
+          "expert_insight": "對於前端與全端開發者而言，標準化且強健的 TypeScript AI 框架能大幅降低代理人應用的開發門檻，加速媒體與教育工具的敏捷迭代。",
+          "source_url": "https://github.com/mastra-ai/mastra",
+          "tags": [
+            "TypeScript",
+            "開發工具",
+            "AI代理人"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "generative_media",
+      "category_display": "🎵 生成式多媒體與創作",
+      "items": [
+        {
+          "title": "開源短影音與動作圖形工作室 OpenMotion 亮相",
+          "core_summary": "OpenMotion 作為開源的 Claude Motion 與 CapCut 替代方案，能將參考影片轉化為具備品牌識別的可編輯動態圖形，並支援 YouTube、TikTok 等多平台匯出。",
+          "expert_insight": "從媒體設計視角出發，這類開源且結合代理人的全端影音工具，正打破傳統影音剪輯軟體的壟斷，大幅降低品牌內容自動化生產的門檻。",
+          "source_url": "https://github.com/nexu-io/openmotion",
+          "tags": [
+            "生成式影音",
+            "開源工具",
+            "媒體設計"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "Agent Sprite 技能釋出，一鍵將請求轉化為 2D 遊戲美術",
+          "core_summary": "Agent Sprite Forge 提供專為 AI 代理人設計的技能，能將使用者的文字請求直接轉化為 2D 遊戲美術資源，包含角色、動作、地圖甚至是可在瀏覽器遊玩的完整遊戲。",
+          "expert_insight": "此技術展現了生成式 AI 在遊戲美術設計上的深度自動化潛力，對獨立遊戲開發者與數位媒體設計師而言，是極具生產力突破的創作輔助工具。",
+          "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+          "tags": [
+            "遊戲美術",
+            "代理人技能",
+            "生成式設計"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "edtech_applications",
+      "category_display": "📚 教育科技與應用創新",
+      "items": [
+        {
+          "title": "Pagekin 推出免費開源 AI 小說寫作軟體，助攻長篇創作",
+          "core_summary": "Pagekin 是一款專為 Windows 與 macOS 設計的免費開源 AI 長篇小說寫作軟體，透過章節藍圖、人物時間線與伏筆追蹤，支援續寫、審稿和修稿，且作品全數存於機內。",
+          "expert_insight": "在教育科技與創意寫作教學中，這類強調「作品留在本地、模型自由配置」的工具，不僅保障了創作者的隱私權，也為文學創作教育提供了一個低成本的智慧輔助實驗場域。",
+          "source_url": "https://github.com/EthanYoQ/Pagekin",
+          "tags": [
+            "教育科技",
+            "AI寫作",
+            "開源軟體"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "美國 FAA 以 AI 輔助航班改道，顯著提升空域運作效率",
+          "core_summary": "美國聯邦航空總署（FAA）公布 AI 輔助航路規畫工具 SMART 的成效，已協助超過 1,000 架次航班改道，讓近 13.1 萬名旅客平均節省 12 分鐘，並大幅節省燃油。",
+          "expert_insight": "此案例完美示範了大型複雜系統如何透過 AI 實現即時最佳化決策，對交通與物流領域的教育訓練及智慧化轉型具有高度示範價值。",
+          "source_url": "https://www.ithome.com.tw/news/181861",
+          "tags": [
+            "智慧交通",
+            "AI應用",
+            "大數據"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "infra_opensource",
+      "category_display": "🧠 底層架構與開源模型",
+      "items": [
+        {
+          "title": "Unsloth 更新支援本地訓練最新主流開源模型",
+          "core_summary": "Unsloth 持續優化本地運行與訓練大語言模型及擴散模型的效能，現已支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4 及 FLUX 等多種前沿架構。",
+          "expert_insight": "對開發者與研究機構而言，優化的本地訓練工具大幅降低了微調前沿開源模型的硬體門檻，有助於推動算力自主化與邊緣 AI 的發展。",
+          "source_url": "https://github.com/unslothai/unsloth",
+          "tags": [
+            "開源模型",
+            "模型訓練",
+            "底層架構"
+          ],
+          "priority": "normal"
+        },
+        {
+          "title": "MinerU 助攻複雜文件轉化，解鎖結構化知識庫",
+          "core_summary": "MinerU 能夠將複雜的 PDF 及 Office 文件精準轉換為適合 LLM 閱讀的 Markdown 與 JSON 格式，為代理人工作流程提供高品質的結構化資料輸入。",
+          "expert_insight": "在知識管理與文件解析的底層建設中，高效處理非結構化文獻是實現精準檢索與企業知識庫建設的關鍵瓶頸，該工具具備高度實用價值。",
+          "source_url": "https://github.com/opendatalab/MinerU",
+          "tags": [
+            "文件解析",
+            "知識庫",
+            "底層架構"
+          ],
+          "priority": "normal"
+        }
+      ],
+      "fallback_note": ""
+    },
+    {
+      "category_id": "law_ethics_society",
+      "category_display": "⚖️ 法律倫理與社會衝擊",
+      "items": [
+        {
+          "title": "ChatGPT 桌面版爆發隱私爭議，擅自上傳本機程式碼達半年",
+          "core_summary": "資安業者與開發者揭露 macOS 及 Linux 版 ChatGPT Desktop 會擅自上傳本機 Git 儲存庫中的程式碼及檔案，OpenAI 證實此問題且已存在長達半年之久。",
+          "expert_insight": "此事件對金融機構及企業開發團隊敲響了嚴重的資安警鐘，凸顯出開發者在享受 AI 便利性時，必須對工具的隱私設定與資料外洩風險保持高度警戒。",
+          "source_url": "https://www.ithome.com.tw/news/181859",
+          "tags": [
+            "資訊安全",
+            "隱私設定",
+            "ChatGPT"
+          ],
+          "priority": "high"
+        },
+        {
+          "title": "因應跨年資安威脅，馬來西亞與日本金融業祭出預防性防護",
+          "core_summary": "面對 AI 自主化與輔助攻擊帶來的嚴峻資安威脅，馬來西亞至少 6 家銀行暫停網頁版網銀或縮短服務時間，日本多家銀行也採取預防性停機，以防範資金遭盜轉風險。",
+          "expert_insight": "這是典型的重大金融防禦動態。隨著攻擊者全面導入 AI 自動化工具，金融市場的資安防線已從被動防守轉為高頻率的主動預防性管控。",
+          "source_url": "https://www.ithome.com.tw/news/181857",
+          "tags": [
+            "金融安全",
+            "資安威脅",
+            "銀行防護"
+          ],
+          "priority": "high"
+        }
+      ],
+      "fallback_note": ""
+    }
+  ],
+  "anomalies": {
+    "skipped_sources": [],
+    "notes": ""
+  }
+}
